@@ -1,6 +1,7 @@
 import Link from "next/link";
+import { DjPhoto } from "@/components/DjPhoto";
 import { PipelineStepper } from "@/components/PipelineStepper";
-import { Waveform } from "@/components/Waveform";
+import { TopTrack } from "@/components/TopTrack";
 import { WorkoutPreview } from "@/components/workouts/WorkoutPreview";
 import { caseStudies, education, experience, skillGroups } from "@/content/resume";
 import { site } from "@/lib/site";
@@ -48,13 +49,7 @@ export default function Home() {
             </a>
           </div>
         </div>
-        <div className="rounded-3xl border border-line bg-panel p-4">
-          <div className="flex items-center justify-between gap-3 px-1 pb-3">
-            <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Waveform</p>
-            <p className="font-mono text-[11px] text-meta">Decorative</p>
-          </div>
-          <Waveform className="h-28 w-full" />
-        </div>
+        <TopTrack />
       </section>
 
       <section id="work" className="scroll-mt-24 border-t border-line">
@@ -186,23 +181,31 @@ export default function Home() {
 
       <section id="about" className="scroll-mt-24 border-t border-line">
         <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
-          <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">05 — About</p>
-          <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Currently building, training, and playing.</h2>
-          <div className="mt-6 max-w-2xl space-y-4 text-base leading-7 text-muted">
-            <p>
-              Alex Wu is a senior software engineer at AT&T. He leads a team of three and designs developer-facing
-              products: a release-management portal, self-service onboarding, and the first internal adoption of a new
-              CI/CD platform.
-            </p>
-            <p>
-              This site is the part a resume bullet cannot show: the decisions, the interaction, and the tools he
-              actually uses.
-            </p>
+          <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
+            <div>
+              <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">05 — About</p>
+              <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Currently building, training, and playing.</h2>
+              <div className="mt-6 max-w-2xl space-y-4 text-base leading-7 text-muted">
+                <p>
+                  Alex Wu is a senior software engineer at AT&T. He leads a team of three and designs developer-facing
+                  products: a release-management portal, self-service onboarding, and the first internal adoption of a new
+                  CI/CD platform.
+                </p>
+                <p>
+                  This site is the part a resume bullet cannot show: the decisions, the interaction, and the tools he
+                  actually uses.
+                </p>
+              </div>
+              <p className="mt-8 max-w-2xl rounded-2xl border border-line bg-panel px-4 py-4 font-mono text-sm leading-6 text-ink">
+                <span className="text-meta">NOW </span>
+                DJing open decks · endurance training · AI-native tools
+              </p>
+            </div>
+            <DjPhoto
+              caption="35mm · Pioneer CDJs, outdoors"
+              sizes="(min-width: 1024px) 520px, 100vw"
+            />
           </div>
-          <p className="mt-8 max-w-2xl rounded-2xl border border-line bg-panel px-4 py-4 font-mono text-sm leading-6 text-ink">
-            <span className="text-meta">NOW </span>
-            DJing open decks · endurance training · AI-native tools
-          </p>
         </div>
       </section>
     </>
