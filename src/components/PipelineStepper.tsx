@@ -4,74 +4,72 @@ import { useState } from "react";
 
 const steps = [
   {
-    short: "Liked",
-    title: "Spotify Liked songs",
-    body: "The pile starts at about 8,000 liked tracks, plus streaming history. A play counts only if it lasts 30 seconds or more.",
+    short: "Loved",
+    title: "Songs I actually love",
+    body: "It starts with a song I already like, buried in a Spotify library that got too big to build a crate from by hand.",
   },
   {
-    short: "3-play",
-    title: "The 3-play filter",
-    body: "Three or more qualifying plays go to the buy pile, most-played first. Fewer than three go to a test bucket and wait.",
+    short: "Replay",
+    title: "The ones I come back to",
+    body: "If I keep replaying it, it earns a place. If it hasn't stuck, it waits. That's how the crate stays full of songs I want to play.",
   },
   {
-    short: "Notion",
-    title: "Notion triage",
-    body: "The buy pile becomes an acquire list. Tracks already in the library are marked so they are not purchased again.",
+    short: "List",
+    title: "A short list, not the whole pile",
+    body: "Doing this by hand was taking forever. A short list is just what I want next. A song I already have stays put.",
   },
   {
     short: "Buy",
-    title: "Purchase in sessions",
-    body: "Crates are bought in sessions against a finite budget, not the whole list at once. Nothing is purchased automatically.",
+    title: "I pick them up myself",
+    body: "A few at a time, when I feel like it. Nothing in this flow buys music for me.",
   },
   {
-    short: "Quality",
-    title: "250 kbps floor",
-    body: "A file under 250 kbps does not enter the library. 250 kbps or higher clears the floor and lands in the inbox folder.",
+    short: "Sound",
+    title: "It has to be fun to play",
+    body: "A thin file isn't fun on a system, so it doesn't come with me. A clean one does.",
   },
   {
-    short: "Rekordbox",
-    title: "Rekordbox analysis",
-    body: "Cleared tracks are analyzed, cued, and prepared for export. This is the last check before the USB.",
+    short: "Cue",
+    title: "Ready before I practice",
+    body: "I cue it so a session is playing, not another hour of prep.",
   },
   {
-    short: "USB",
-    title: "USB library",
-    body: "Rekordbox exports the crate to USB. auxjack-the-ripper is the public repo for the library tooling around this flow.",
+    short: "Crate",
+    title: "A crate I can plug in",
+    body: "It lands on a USB. I plug it into the CDJs and play.",
   },
 ];
 
-const samples = [
-  { id: "A", plays: 18, kbps: 320, owned: false },
-  { id: "B", plays: 9, kbps: 256, owned: false },
-  { id: "C", plays: 4, kbps: 128, owned: false },
-  { id: "D", plays: 3, kbps: 320, owned: true },
-  { id: "E", plays: 2, kbps: 320, owned: false },
-  { id: "F", plays: 1, kbps: 192, owned: false },
+const tracks = [
+  { title: "Highway Patrol", artist: "Yung Lean", plays: 30, kbps: 320, owned: false },
+  { title: "Altogether", artist: "Warpstr", plays: 14, kbps: 320, owned: false },
+  { title: "Loud Places", artist: "Jamie xx", plays: 8, kbps: 256, owned: false },
+  { title: "New Year's Rain", artist: "Delayed Dreams", plays: 5, kbps: 128, owned: false },
+  { title: "Silence Is Loud", artist: "Nia Archives", plays: 4, kbps: 320, owned: true },
+  { title: "Gosh", artist: "Jamie xx", plays: 2, kbps: 320, owned: false },
 ];
 
-type Tone = "buy" | "hold" | "drop" | "wait";
+type Track = (typeof tracks)[number];
 
-function statusFor(track: (typeof samples)[number], step: number): { label: string; tone: Tone } {
-  const buy = track.plays >= 3;
-  const quality = track.kbps >= 250;
-  if (step === 0) return { label: "In Liked songs", tone: "wait" };
-  if (!buy) return { label: "Test bucket", tone: "hold" };
-  if (step === 1) return { label: "Buy pile", tone: "buy" };
-  if (track.owned) return { label: "Already owned — skip", tone: "drop" };
-  if (step === 2) return { label: "On the acquire list", tone: "buy" };
-  if (step === 3) return { label: quality ? "Buy this session" : "Held for a quality check", tone: quality ? "buy" : "hold" };
-  if (!quality) return { label: "Under 250 kbps — rejected", tone: "drop" };
-  if (step === 4) return { label: "Passes the quality floor", tone: "buy" };
-  if (step === 5) return { label: "Analyzed in Rekordbox", tone: "buy" };
-  return { label: "On the USB", tone: "buy" };
+function storyFor(track: Track, step: number): { label: string; moving: boolean } {
+  const replayed = track.plays >= 3;
+  const clean = track.kbps >= 250;
+
+  if (step === 0) return { label: "A song I love", moving: true };
+  if (!replayed) return { label: "Hasn't stuck yet", moving: false };
+  if (step === 1) return { label: "I keep coming back", moving: true };
+  if (track.owned) return { label: "Already in the crate", moving: false };
+  if (step === 2) return { label: "On the short list", moving: true };
+  if (step === 3) {
+    return clean
+      ? { label: "I'll pick this up", moving: true }
+      : { label: "I'll hear the file first", moving: true };
+  }
+  if (!clean) return { label: "Too thin to play out", moving: false };
+  if (step === 4) return { label: "Sounds good enough", moving: true };
+  if (step === 5) return { label: "Cued for practice", moving: true };
+  return { label: "In the crate", moving: true };
 }
-
-const toneClass: Record<Tone, string> = {
-  buy: "text-mid",
-  hold: "text-amber",
-  drop: "text-high",
-  wait: "text-muted",
-};
 
 export function PipelineStepper() {
   const [step, setStep] = useState(0);
@@ -137,52 +135,32 @@ export function PipelineStepper() {
               type="button"
               onClick={() => move(step + 1)}
               disabled={step === steps.length - 1}
-              className="inline-flex min-h-11 items-center rounded-full bg-ink px-4 text-sm text-canvas transition-colors duration-200 hover:bg-white disabled:cursor-not-allowed disabled:opacity-40"
+              className="inline-flex min-h-11 items-center rounded-full bg-ink px-5 text-sm text-canvas transition-colors duration-200 hover:bg-white disabled:cursor-not-allowed disabled:opacity-40"
             >
               Next
             </button>
           </div>
           <p className="mt-4 font-mono text-[11px] tracking-[0.08em] text-meta uppercase">Arrow keys move the step</p>
         </div>
-        <div className="min-w-0 overflow-x-auto rounded-2xl border border-line bg-canvas">
-          <table className="w-full min-w-[520px] text-left text-sm">
-            <caption className="border-b border-line px-4 py-3 text-left text-meta">
-              Illustrative samples, not tracks from the real library, and not purchase counts.
-            </caption>
-            <thead className="font-mono text-[11px] tracking-[0.12em] text-meta uppercase">
-              <tr>
-                <th scope="col" className="px-4 py-3 font-normal">
-                  Sample
-                </th>
-                <th scope="col" className="px-4 py-3 text-right font-normal">
-                  Plays
-                </th>
-                <th scope="col" className="px-4 py-3 text-right font-normal">
-                  kbps
-                </th>
-                <th scope="col" className="px-4 py-3 font-normal">
-                  At this step
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {samples.map((track) => {
-                const status = statusFor(track, step);
-                return (
-                  <tr key={track.id} className="border-t border-line">
-                    <th scope="row" className="px-4 py-3 font-medium text-ink">
-                      Sample {track.id}
-                      {track.owned ? <span className="ml-2 font-mono text-[11px] text-meta">OWNED</span> : null}
-                    </th>
-                    <td className="px-4 py-3 text-right text-muted tabular-nums">{track.plays}</td>
-                    <td className="px-4 py-3 text-right text-muted tabular-nums">{track.kbps}</td>
-                    <td className={`px-4 py-3 ${toneClass[status.tone]}`}>{status.label}</td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
+        <ul aria-label="Songs at this step" className="min-w-0 divide-y divide-line overflow-hidden rounded-2xl border border-line bg-canvas">
+          {tracks.map((track) => {
+            const status = storyFor(track, step);
+            return (
+              <li key={track.title} className="px-4 py-3.5 sm:px-5">
+                <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+                  <p className="min-w-0 text-[15px] leading-6 text-ink">
+                    <span className="font-medium">{track.title}</span>
+                    <span className="text-meta"> · {track.artist}</span>
+                  </p>
+                  <p className={`shrink-0 text-sm ${status.moving ? "text-ink" : "text-meta"}`}>{status.label}</p>
+                </div>
+                <p className="mt-1 font-mono text-[11px] tracking-[0.06em] text-meta">
+                  {track.plays} plays · {track.kbps} kbps
+                </p>
+              </li>
+            );
+          })}
+        </ul>
       </div>
     </div>
   );
