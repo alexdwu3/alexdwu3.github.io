@@ -7,7 +7,7 @@ export const experience = [
         title: "Senior Software Engineer",
         dates: "Jan 2024 – Present",
         bullets: [
-          "Lead a team of three engineers: running 1:1s, giving performance feedback, and setting priorities.",
+          "Lead a team of 5 engineers: running 1:1s, giving performance feedback, and setting priorities.",
           "Designed and launched a release-management portal that streamlined production deployments and enforced software policies, keeping a consistent approach across the enterprise.",
           "Turned build, security scanning, and artifact publishing into templated self-service onboarding through GitHub Actions and Backstage, bringing 50% of AT&T apps onto one standardized developer experience.",
           "Led the first internal adoption of a new CI/CD platform, developing product enhancements and providing feedback that shaped its broader rollout.",

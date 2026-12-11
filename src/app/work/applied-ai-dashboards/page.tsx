@@ -107,7 +107,7 @@ export default function AppliedAiPage() {
           <div className="mt-6 max-w-3xl space-y-4 text-base leading-7 text-muted">
             <p>
               Two builds that went through that loop: the 2026 workout breakdown on this page, and a holiday fare watch.
-              The fare watch checks weekly fares out of Atlanta for upcoming company holidays and keeps destinations whose
+              The fare watch checks weekly fares for upcoming company holidays and keeps destinations whose
               historical temperatures average 40–90°F, using Open-Meteo. A holiday switch and a sort sit on the view.
               Destinations that drop out are listed with a reason. It searches. It never books.
             </p>
