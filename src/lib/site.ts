@@ -10,9 +10,9 @@ export const site = {
   auxjack: "https://github.com/alexdwu3/auxjack-the-ripper",
   location: "Atlanta",
   headline: "Product engineer building polished products and AI\u2011native tools.",
-  support: "Senior Software Engineer at AT&T, leading a team of three engineers.",
+  support: "Senior Software Engineer at AT&T. I lead a team of three engineers.",
   description:
-    "Alex Wu is a product engineer and Senior Software Engineer at AT&T. This site covers polished product work, a DJ crate pipeline, applied AI workflows, and a 2026 training dashboard.",
+    "I am a product engineer and a Senior Software Engineer at AT&T. This site is the work I actually use: a DJ crate pipeline, applied AI workflows, and a 2026 training dashboard.",
 } as const;
 
 const DEFAULT_SITE_URL = "https://alexdwu3.github.io";

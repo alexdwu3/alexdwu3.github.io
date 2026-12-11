@@ -16,7 +16,7 @@ export function DjPhoto({ caption, sizes, className = "", priority = false }: Dj
       <div className="overflow-hidden rounded-3xl border border-line bg-panel">
         <Image
           src="/images/dj-set.jpg"
-          alt="Alex DJing outdoors on Pioneer CDJs"
+          alt="Me DJing outdoors on Pioneer CDJs"
           width={WIDTH}
           height={HEIGHT}
           sizes={sizes}
@@ -24,7 +24,7 @@ export function DjPhoto({ caption, sizes, className = "", priority = false }: Dj
           style={{ height: "auto" }}
           className="w-full"
         />
-        <figcaption className="border-t border-line px-4 py-3 font-mono text-[11px] leading-5 tracking-[0.14em] text-meta uppercase">
+        <figcaption className="border-t border-line px-4 py-3 font-mono text-[11px] leading-5 tracking-[0.12em] text-meta">
           {caption}
         </figcaption>
       </div>

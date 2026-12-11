@@ -8,7 +8,7 @@ import { lifts } from "@/lib/lift-data";
 export const metadata: Metadata = {
   title: "Applied AI Workflows & Custom Personal Dashboards",
   description:
-    "Domain rules, human approval gates, and custom dashboards Alex Wu designed on top of Grok Bot, including his 2026 workout breakdown.",
+    "Domain rules, human approval gates, and custom dashboards I designed on top of Grok Bot, including my 2026 workout breakdown.",
   alternates: { canonical: "/work/applied-ai-dashboards" },
 };
 
@@ -35,7 +35,7 @@ const contributions = [
     n: "04",
     title: "Loop-driven development",
     detail:
-      "Requirements, then design, build, verify, and review, repeated until the result is right. Alex writes the requirements and judges each pass, including pull-request review.",
+      "Requirements, then design, build, verify, and review, repeated until the result is right. I write the requirements and judge each pass, including pull-request review.",
   },
   {
     n: "05",
@@ -63,24 +63,24 @@ export default function AppliedAiPage() {
         Applied AI Workflows & Custom Personal Dashboards
       </h1>
       <p className="mt-5 max-w-2xl text-lg leading-8 text-muted">
-        Grok Bot is the platform. Alex designs what runs on it: the boundaries, the gates, and the views.
+        Grok Bot is the platform. I design what runs on it: the boundaries, the gates, and the views.
       </p>
 
       <aside className="mt-8 max-w-3xl rounded-2xl border border-line bg-panel px-5 py-4 text-base leading-7 text-muted">
         Grok Bot is an AI assistant platform that can run specialist agents, scheduled routines, and interactive Pages.
-        Alex did not invent Grok Bot. He configures and directs it.
+        I did not invent Grok Bot. I configure it and direct it.
       </aside>
 
       <div className="mt-12 grid gap-10 border-t border-line pt-10 lg:grid-cols-[180px_minmax(0,1fr)]">
         <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Problem</h2>
         <p className="max-w-3xl text-base leading-7 text-muted">
-          Training, money, DJing, and travel each lived in a different tool. He wanted one place to ask for
-          something and get back a clear, purpose-built view of his own data.
+          Training, money, DJing, and travel each lived in a different tool. I wanted one place to ask for
+          something and get back a clear, purpose-built view of my own data.
         </p>
       </div>
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[180px_minmax(0,1fr)]">
-        <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">What he designed</h2>
+        <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">What I designed</h2>
         <ol className="grid gap-3">
           {contributions.map((item) => (
             <li key={item.n} className="rounded-2xl border border-line bg-panel p-5">
@@ -103,7 +103,7 @@ export default function AppliedAiPage() {
               </li>
             ))}
           </ol>
-          <p className="mt-4 max-w-3xl text-sm text-meta">Feedback from the view goes back to Alex, who decides whether another pass is needed.</p>
+          <p className="mt-4 max-w-3xl text-sm text-meta">Feedback from the view comes back to me, and I decide whether another pass is needed.</p>
           <div className="mt-6 max-w-3xl space-y-4 text-base leading-7 text-muted">
             <p>
               Two builds that went through that loop: the 2026 workout breakdown on this page, and a holiday fare watch.
@@ -135,7 +135,7 @@ export default function AppliedAiPage() {
                   Grok Bot provides
                 </th>
                 <th scope="col" className="px-4 py-3 font-normal">
-                  Alex decides
+                  I decide
                 </th>
               </tr>
             </thead>

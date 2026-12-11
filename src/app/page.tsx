@@ -3,7 +3,7 @@ import { DjPhoto } from "@/components/DjPhoto";
 import { PipelineStepper } from "@/components/PipelineStepper";
 import { TopTrack } from "@/components/TopTrack";
 import { WorkoutPreview } from "@/components/workouts/WorkoutPreview";
-import { caseStudies, education, experience, skillGroups } from "@/content/resume";
+import { education, experience, skillGroups } from "@/content/resume";
 import { site } from "@/lib/site";
 
 export default function Home() {
@@ -54,44 +54,16 @@ export default function Home() {
 
       <section id="work" className="scroll-mt-24 border-t border-line">
         <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
-          <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">01 — Featured</p>
-          <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Two tools, built and used.</h2>
-          <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
-            The resume covers platform work at AT&T. These show the other half: a buying rule for a DJ library, and the
-            product rules behind personal dashboards. Grok Bot is the platform those dashboards run on. Alex did not
-            create it.
-          </p>
-          <div className="mt-10 grid gap-4 md:grid-cols-2">
-            {caseStudies.map((study) => (
-              <Link
-                key={study.href}
-                href={study.href}
-                className="group flex h-full flex-col rounded-3xl border border-line bg-panel p-6 transition-colors duration-200 hover:border-low hover:bg-panel-2"
-              >
-                <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">{study.eyebrow}</p>
-                <h3 className="mt-4 text-2xl tracking-tight text-ink">{study.title}</h3>
-                <p className="mt-3 flex-1 text-base leading-7 text-muted">{study.problem}</p>
-                <ul className="mt-6 flex flex-wrap gap-2">
-                  {study.skills.map((skill) => (
-                    <li key={skill} className="rounded-full border border-line px-3 py-1 font-mono text-[11px] tracking-[0.08em] text-meta uppercase">
-                      {skill}
-                    </li>
-                  ))}
-                </ul>
-                <p className="mt-6 text-sm text-low">Read the case study</p>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="lab" className="scroll-mt-24 border-t border-line">
-        <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
-          <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">02 — Lab</p>
+          <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">01 — Lab</p>
           <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Walk the crate pipeline.</h2>
           <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
-            The 3-play rule and the 250 kbps floor are the real filter. The six rows are samples, so the interaction can
-            be shown without pretending they are purchased tracks.
+            I only started DJing this year. The 3-play rule and the 250 kbps floor are how a liked song gets onto a USB.
+            The six rows are samples, so this can be tried without pretending they are tracks I bought.
+          </p>
+          <p className="mt-4">
+            <Link href="/work/dj-crate" className="text-sm text-low underline decoration-line underline-offset-4">
+              How this changed the way I practice
+            </Link>
           </p>
           <div className="mt-8">
             <PipelineStepper />
@@ -101,7 +73,7 @@ export default function Home() {
 
       <section id="training" className="scroll-mt-24 border-t border-line">
         <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
-          <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">03 — 2026 training</p>
+          <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">02 — 2026 training</p>
           <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Yearly workout breakdown.</h2>
           <div className="mt-8">
             <WorkoutPreview />
@@ -111,7 +83,7 @@ export default function Home() {
 
       <section id="experience" className="scroll-mt-24 border-t border-line">
         <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
-          <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">04 — Experience</p>
+          <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">03 — Experience</p>
           <div className="mt-3 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <h2 className="max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Resume snapshot.</h2>
             <a
@@ -181,31 +153,27 @@ export default function Home() {
 
       <section id="about" className="scroll-mt-24 border-t border-line">
         <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
-          <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
-            <div>
-              <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">05 — About</p>
-              <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Currently building, training, and playing.</h2>
-              <div className="mt-6 max-w-2xl space-y-4 text-base leading-7 text-muted">
-                <p>
-                  Alex Wu is a senior software engineer at AT&T. He leads a team of three and designs developer-facing
-                  products: a release-management portal, self-service onboarding, and the first internal adoption of a new
-                  CI/CD platform.
-                </p>
-                <p>
-                  This site is the part a resume bullet cannot show: the decisions, the interaction, and the tools he
-                  actually uses.
-                </p>
-              </div>
-              <p className="mt-8 max-w-2xl rounded-2xl border border-line bg-panel px-4 py-4 font-mono text-sm leading-6 text-ink">
-                <span className="text-meta">NOW </span>
-                DJing open decks · endurance training · AI-native tools
-              </p>
-            </div>
-            <DjPhoto
-              caption="35mm · Pioneer CDJs, outdoors"
-              sizes="(min-width: 1024px) 520px, 100vw"
-            />
+          <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">04 — About</p>
+          <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Currently building, training, and playing.</h2>
+          <DjPhoto
+            className="mt-8 max-w-3xl"
+            caption="35mm · Jul 4, 2026"
+            sizes="(min-width: 768px) 768px, 100vw"
+          />
+          <div className="mt-8 max-w-2xl space-y-4 text-base leading-7 text-muted">
+            <p>
+              I am a senior software engineer at AT&T. I lead a team of three and design developer-facing products: a
+              release-management portal, self-service onboarding, and the first internal adoption of a new CI/CD platform.
+            </p>
+            <p>
+              This site is the part a resume bullet cannot show: the decisions, the interaction, and the tools I actually
+              use.
+            </p>
           </div>
+          <p className="mt-8 max-w-2xl rounded-2xl border border-line bg-panel px-4 py-4 font-mono text-sm leading-6 text-ink">
+            <span className="text-meta">NOW </span>
+            DJing open decks · endurance training · AI-native tools
+          </p>
         </div>
       </section>
     </>

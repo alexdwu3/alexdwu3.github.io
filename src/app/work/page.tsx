@@ -4,7 +4,7 @@ import { caseStudies } from "@/content/resume";
 
 export const metadata: Metadata = {
   title: "Work",
-  description: "Case studies by Alex Wu: a DJ crate pipeline and applied AI dashboards.",
+  description: "Two things I built and use: a DJ crate pipeline, and applied AI dashboards.",
   alternates: { canonical: "/work" },
 };
 

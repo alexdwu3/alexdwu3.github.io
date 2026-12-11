@@ -7,7 +7,7 @@ import { lifts } from "@/lib/lift-data";
 export const metadata: Metadata = {
   title: "2026 workouts",
   description:
-    "Alex Wu’s 2026 training log from January 1 to December 9: calendar, hours, run miles, heart-rate zones, and lifting progress.",
+    "My 2026 training log from January 1 to December 9: calendar, hours, run miles, heart-rate zones, and lifting progress.",
   alternates: { canonical: "/workouts" },
 };
 
