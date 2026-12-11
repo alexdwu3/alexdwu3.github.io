@@ -25,6 +25,10 @@ export default function WorkoutsPage() {
         Every logged session from January 1 through December 9. Garmin cardio, one hills run, and 59 Hevy strength
         sessions. Built as a dark, filterable view of that log.
       </p>
+      <p className="mt-4 mb-6 max-w-2xl text-base leading-7 text-muted">
+        I use an agent to structure and track all my workouts. It builds the weekly plan, logs sessions from Garmin and
+        Strava, and keeps the volume and targets on track.
+      </p>
       <WorkoutDashboard links={links} />
     </div>
   );

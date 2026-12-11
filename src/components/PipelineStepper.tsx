@@ -41,12 +41,12 @@ const steps = [
 ];
 
 const tracks = [
-  { title: "Highway Patrol", artist: "Yung Lean", plays: 30, kbps: 320, owned: false },
-  { title: "Altogether", artist: "Warpstr", plays: 14, kbps: 320, owned: false },
-  { title: "Loud Places", artist: "Jamie xx", plays: 8, kbps: 256, owned: false },
-  { title: "New Year's Rain", artist: "Delayed Dreams", plays: 5, kbps: 128, owned: false },
-  { title: "Silence Is Loud", artist: "Nia Archives", plays: 4, kbps: 320, owned: true },
-  { title: "Gosh", artist: "Jamie xx", plays: 2, kbps: 320, owned: false },
+  { title: "Under Your Spell", artist: "Snow Strippers", plays: 207, kbps: 320, owned: false },
+  { title: "Constant Repeat", artist: "Charli XCX", plays: 126, kbps: 320, owned: false },
+  { title: "I Go (DJ Koze Remix)", artist: "Peggy Gou", plays: 124, kbps: 320, owned: false },
+  { title: "Turn Me On", artist: "Black Coffee", plays: 19, kbps: 202, owned: false },
+  { title: "poster boy", artist: "2hollis", plays: 139, kbps: 320, owned: true },
+  { title: "Dance Dance Dance!", artist: "Barry Can't Swim", plays: 2, kbps: 320, owned: false },
 ];
 
 type Track = (typeof tracks)[number];
