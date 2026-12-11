@@ -55,7 +55,7 @@ export default function Home() {
       <section id="work" className="scroll-mt-24 border-t border-line">
         <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
           <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">01 — Lab</p>
-          <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Walk the crate pipeline.</h2>
+          <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Building my DJ crate.</h2>
           <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
             I wanted to build a DJ library, but doing it by hand was taking forever. I wanted the crates full of songs I
             actually love, so practicing and playing out stays fun. These are a few of those songs, on the way from
@@ -76,6 +76,10 @@ export default function Home() {
         <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
           <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">02 — 2026 training</p>
           <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Yearly workout breakdown.</h2>
+          <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
+            I use an agent to structure and track all my workouts. It builds the weekly plan, logs sessions from Garmin
+            and Strava, and keeps the volume and targets on track.
+          </p>
           <div className="mt-8">
             <WorkoutPreview />
           </div>
