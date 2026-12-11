@@ -106,8 +106,8 @@ export default function DjCratePage() {
         <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Try the rule</h2>
         <div>
           <p className="max-w-3xl text-base leading-7 text-muted">
-            Step through the same funnel. The samples show how play count, ownership, and bitrate are treated. They are
-            not tracks from my library.
+            The same songs, walked from a like to a crate. Building the library by hand was the slow part. This is the
+            flow that keeps it full of tracks I actually want to play.
           </p>
           <div className="mt-6">
             <PipelineStepper />

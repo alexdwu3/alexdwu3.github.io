@@ -57,8 +57,9 @@ export default function Home() {
           <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">01 — Lab</p>
           <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Walk the crate pipeline.</h2>
           <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
-            I only started DJing this year. The 3-play rule and the 250 kbps floor are how a liked song gets onto a USB.
-            The six rows are samples, so this can be tried without pretending they are tracks I bought.
+            I wanted to build a DJ library, but doing it by hand was taking forever. I wanted the crates full of songs I
+            actually love, so practicing and playing out stays fun. These are a few of those songs, on the way from
+            Spotify to a USB I can plug into the CDJs.
           </p>
           <p className="mt-4">
             <Link href="/work/dj-crate" className="text-sm text-low underline decoration-line underline-offset-4">
