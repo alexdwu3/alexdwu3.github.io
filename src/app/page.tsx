@@ -52,6 +52,17 @@ export default function Home() {
         <TopTrack />
       </section>
 
+      <section className="border-t border-line">
+        <div className="mx-auto w-full max-w-6xl px-5 py-12 sm:px-8 md:py-16">
+          <h2 className="max-w-3xl text-3xl tracking-tight text-ink md:text-4xl">
+            How I&apos;ve been running things agentically.
+          </h2>
+          <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
+            The DJ crate, and this year of training.
+          </p>
+        </div>
+      </section>
+
       <section id="work" className="scroll-mt-24 border-t border-line">
         <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
           <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">01 — Lab</p>
