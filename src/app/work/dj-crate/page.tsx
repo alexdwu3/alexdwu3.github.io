@@ -7,15 +7,15 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "DJ Crate Pipeline",
   description:
-    "How Alex Wu turns about 8,000 Spotify Liked tracks into a Rekordbox USB library with a 3-play rule and a 250 kbps quality floor.",
+    "I only started DJing in 2026. This workflow bridges Spotify discovery into Rekordbox USB crates so I can practice and play instead of fighting library prep.",
   alternates: { canonical: "/work/dj-crate" },
 };
 
 const flow = [
-  { title: "Liked songs", detail: "About 8,000 Spotify Liked tracks, plus streaming history." },
-  { title: "3-play filter", detail: "Plays of 30 seconds or more. Three or more go to the buy pile, most-played first." },
-  { title: "Notion triage", detail: "An acquire list. Tracks already owned are not bought again." },
-  { title: "Purchase", detail: "Bought in sessions, against a finite budget. Never automatic." },
+  { title: "Liked songs", detail: "About 8,000 Spotify liked tracks, plus my streaming history." },
+  { title: "3-play filter", detail: "A play counts at 30 seconds or more. Three or more go to the buy pile, most-played first." },
+  { title: "Notion triage", detail: "My acquire list. If I already own a track, I do not buy it again." },
+  { title: "Purchase", detail: "I buy in sessions, against a finite budget. Never automatic." },
   { title: "Quality floor", detail: "250 kbps or higher. Lower files do not enter the library." },
   { title: "Rekordbox and USB", detail: "Analyze, cue, and export. auxjack-the-ripper is the public tooling repo." },
 ];
@@ -29,39 +29,32 @@ export default function DjCratePage() {
         </Link>
         <span> / 01</span>
       </p>
-      <div className="mt-6 max-w-3xl">
-        <h1 className="text-4xl tracking-tight text-ink md:text-5xl">DJ Crate Pipeline</h1>
-        <p className="mt-5 max-w-2xl text-lg leading-8 text-muted">
-          A buying rule for a large Spotify library: what gets purchased, what waits, and what is good enough to DJ with.
-        </p>
-      </div>
+      <h1 className="mt-6 max-w-3xl text-4xl tracking-tight text-ink md:text-5xl">DJ Crate Pipeline</h1>
       <DjPhoto
-        className="mt-10 max-w-3xl"
-        caption="Outdoor set · Pioneer CDJs"
+        className="mt-8 max-w-3xl"
+        caption="35mm · Jul 4, 2026"
         sizes="(min-width: 768px) 768px, 100vw"
         priority
       />
+      <p className="mt-8 max-w-2xl text-lg leading-8 text-muted">
+        I only started DJing earlier this year. The sets got better once the week stopped disappearing into library prep.
+      </p>
 
-      <div className="mt-12 grid gap-10 border-t border-line pt-10 lg:grid-cols-[180px_minmax(0,1fr)]">
-        <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Problem</h2>
-        <p className="max-w-3xl text-base leading-7 text-muted">
-          About 8,000 liked songs, a finite budget, and crates that get bought in sessions rather than all at once. The
-          annoying part is re-buying tracks that are already owned, and filling a USB with files that are not worth playing.
+      <div className="mt-8 max-w-3xl space-y-4 text-base leading-7 text-muted">
+        <p>
+          About 8,000 Spotify liked songs, a finite budget, and CDJs that need a USB ready to play. The slow part was
+          choosing what to buy, not buying a track I already owned, and showing up still stuck in prep.
+        </p>
+        <p>
+          I built a workflow that bridges what I find on Spotify into curated Rekordbox crates. I also worked through the
+          drift between GoPro video and Rekordbox audio, so a filmed set lined up when I watched it back. That is what
+          let me learn fast. Tracks were easy to reach, and the hours went into practicing and playing on CDJs instead of
+          fighting the library by hand.
         </p>
       </div>
 
-      <div className="mt-10 grid gap-10 lg:grid-cols-[180px_minmax(0,1fr)]">
-        <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Constraints</h2>
-        <ul className="max-w-3xl space-y-3 text-base leading-7 text-muted">
-          <li className="border-l border-line pl-4">Spotify liked songs and streaming history are the source. A play counts at 30 seconds or more.</li>
-          <li className="border-l border-line pl-4">Notion is the triage list between “want” and “bought.”</li>
-          <li className="border-l border-line pl-4">Purchases happen in sessions. The pipeline does not check out on its own.</li>
-          <li className="border-l border-line pl-4">Rekordbox is where analysis and the USB export happen.</li>
-        </ul>
-      </div>
-
-      <div className="mt-10 grid gap-10 lg:grid-cols-[180px_minmax(0,1fr)]">
-        <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Approach</h2>
+      <div className="mt-12 grid gap-10 border-t border-line pt-10 lg:grid-cols-[180px_minmax(0,1fr)]">
+        <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">The rule</h2>
         <div>
           <ol className="grid gap-3 sm:grid-cols-2">
             {flow.map((step, index) => (
@@ -74,29 +67,30 @@ export default function DjCratePage() {
           </ol>
           <div className="mt-6 max-w-3xl space-y-4 text-base leading-7 text-muted">
             <p>
-              The 3-play rule is a taste filter with a budget attached. Hearing a track twice is not enough to spend money
-              on it. Three qualifying plays, ranked most-played first, is the line where it moves from curiosity to crate.
+              The 3-play rule is a taste filter with a budget attached. Hearing a track twice is not enough for me to
+              spend money on it. Three qualifying plays, most-played first, is where it moves from curiosity to the crate.
               Everything under that line stays in a test bucket.
             </p>
             <p>
               The quality floor is the other half. A file under 250 kbps can be cheap and still sound wrong on a system.
-              250 kbps or higher is the minimum that gets analyzed into Rekordbox and exported to USB.
+              250 kbps or higher is what I analyze in Rekordbox and export to USB. Notion sits between want and bought, so
+              a track I already own is not purchased again. I buy in sessions. Nothing in this pipeline buys music on its
+              own.
             </p>
           </div>
         </div>
       </div>
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[180px_minmax(0,1fr)]">
-        <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Result</h2>
+        <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">What I publish</h2>
         <div className="max-w-3xl space-y-4 text-base leading-7 text-muted">
           <p>
-            What is fixed is the rule, not a published purchase total. Tracks with at least three plays of 30 seconds or
-            more go to the buy pile, most-played first. Fewer than three wait. Files under 250 kbps do not enter the USB
-            library. Tracks already owned are not bought again.
+            What is fixed is the rule, not a purchase total. Tracks with at least three plays of 30 seconds or more go to
+            the buy pile, most-played first. Fewer than three wait. Files under 250 kbps do not enter the USB library.
           </p>
           <p>
-            Library size and dollars spent are not listed here. Those counts are still Alex’s to confirm, and this page
-            does not invent them.
+            Library size and dollars spent are not listed here. I have not confirmed those counts for this page, and I am
+            not going to invent them.
           </p>
           <p>
             The public repo for the library tooling is{" "}
@@ -109,11 +103,11 @@ export default function DjCratePage() {
       </div>
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[180px_minmax(0,1fr)]">
-        <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Craft</h2>
+        <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Try the rule</h2>
         <div>
           <p className="max-w-3xl text-base leading-7 text-muted">
-            Step through the same funnel. Samples show how the rule treats play count, ownership, and bitrate. They are
-            not tracks from the library.
+            Step through the same funnel. The samples show how play count, ownership, and bitrate are treated. They are
+            not tracks from my library.
           </p>
           <div className="mt-6">
             <PipelineStepper />
@@ -122,11 +116,11 @@ export default function DjCratePage() {
       </div>
 
       <div className="mt-10 grid gap-10 border-b border-line pb-12 lg:grid-cols-[180px_minmax(0,1fr)]">
-        <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">How AI was used</h2>
+        <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">How I use AI</h2>
         <div className="max-w-3xl space-y-4 text-base leading-7 text-muted">
           <p>
-            Agents help draft filters, the shape of the Notion acquire list, and changes to the tooling. Alex sets the
-            3-play rule and the quality floor, and he is the one who decides a track gets purchased.
+            Agents help me draft filters, the shape of the Notion acquire list, and changes to the tooling. I set the
+            3-play rule and the quality floor, and I am the one who decides a track gets purchased.
           </p>
           <p>Nothing in this pipeline buys music on its own.</p>
         </div>

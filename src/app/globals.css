@@ -43,20 +43,6 @@ main .grid > * {
   outline-offset: 3px;
 }
 
-@media (hover: hover) and (pointer: fine) {
-  .track-waveform g {
-    transition: opacity 160ms ease;
-  }
-
-  .track-waveform:hover g {
-    opacity: 0.42;
-  }
-
-  .track-waveform g:hover {
-    opacity: 1;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

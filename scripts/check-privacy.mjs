@@ -44,8 +44,10 @@ if (activities.some((activity) => activity.url) || lifts.some((session) => sessi
 
 const topTrack = JSON.parse(fs.readFileSync(path.join(root, "src/data/top-track.json"), "utf8"));
 const topTrackText = JSON.stringify(topTrack);
-if (topTrack.bars?.length !== 96 || topTrack.bands?.length !== 96) {
-  failures.push("top-track.json should contain 96 waveform bars and 96 frequency bands");
+if (topTrack.bars?.length !== 360 || topTrack.bands?.length !== 360) {
+  failures.push(
+    `top-track.json should contain 360 waveform bars and 360 frequency bands, found ${topTrack.bars?.length ?? 0} bars and ${topTrack.bands?.length ?? 0} bands`,
+  );
 }
 if (/previewUrl|previewFile|artworkUrl|\/tmp\//.test(topTrackText)) {
   failures.push("top-track.json includes a preview path, signed url, or artwork url");

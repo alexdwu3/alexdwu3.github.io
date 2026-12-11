@@ -1,9 +1,15 @@
-import { useId } from "react";
 import topTrack from "@/data/top-track.json";
 
-const LOW = "var(--color-low, #5b93ff)";
-const MID = "var(--color-mid, #3dce8a)";
-const HIGH = "var(--color-high, #ff5d3a)";
+const LOW = "var(--color-low)";
+const MID = "var(--color-mid)";
+const HIGH = "var(--color-high)";
+const CORE = "var(--color-ink)";
+const AXIS = "var(--color-line)";
+
+const CENTER = 50;
+const REACH = 47;
+const PEAK_WIDTH = 1.2;
+const CORE_WIDTH = 1.45;
 
 const PERIOD_LABEL: Record<string, string> = {
   LAST_30_DAYS: "Last 30 days",
@@ -15,13 +21,20 @@ type Band = {
   high: number;
 };
 
-function bandShares(band: Band) {
-  const low = Math.max(0, band.low);
-  const mid = Math.max(0, band.mid);
-  const high = Math.max(0, band.high);
-  const total = low + mid + high;
-  if (total <= 0) return [1 / 3, 1 / 3, 1 / 3] as const;
-  return [low / total, mid / total, high / total] as const;
+function clamp01(value: number) {
+  if (!Number.isFinite(value)) return 0;
+  return Math.min(1, Math.max(0, value));
+}
+
+function round2(value: number) {
+  return Math.round(value * 100) / 100;
+}
+
+function pushPair(parts: string[], inner: number, outer: number, x: number) {
+  if (outer <= inner + 0.2) return;
+  const start = Math.max(0, inner - 0.45);
+  parts.push(`M${x} ${round2(CENTER - outer)}L${x} ${round2(CENTER - start)}`);
+  parts.push(`M${x} ${round2(CENTER + start)}L${x} ${round2(CENTER + outer)}`);
 }
 
 if (topTrack.bars.length !== topTrack.bands.length) {
@@ -29,60 +42,71 @@ if (topTrack.bars.length !== topTrack.bands.length) {
 }
 
 function TrackWaveform({ title, artist }: { title: string; artist: string }) {
-  const bars = topTrack.bars;
-  const bands = topTrack.bands;
-  const reactId = useId().replace(/[^a-zA-Z0-9_-]/g, "");
-  const barWidth = 0.74;
+  const count = topTrack.bars.length;
+  const highParts: string[] = [];
+  const midParts: string[] = [];
+  const lowParts: string[] = [];
+  const coreParts: string[] = [];
+
+  topTrack.bars.forEach((amplitude, index) => {
+    const band: Band = topTrack.bands[index] ?? { low: 0, mid: 0, high: 0 };
+    const peak = clamp01(amplitude);
+    const low = clamp01(band.low);
+    const mid = clamp01(band.mid);
+    const high = clamp01(band.high);
+    const total = low + mid + high;
+    const lowShare = total > 0 ? low / total : 1 / 3;
+    const midShare = total > 0 ? mid / total : 1 / 3;
+    const half = Math.max(1.1, peak * REACH);
+    const lowOuter = half * lowShare;
+    const midOuter = half * (lowShare + midShare);
+    const coreOuter = Math.min(half * 0.74, Math.max(half * 0.16, lowOuter * 0.66));
+    const x = index + 0.5;
+
+    pushPair(highParts, Math.max(coreOuter, midOuter), half, x);
+    pushPair(midParts, Math.max(coreOuter, lowOuter), midOuter, x);
+    pushPair(lowParts, coreOuter, lowOuter, x);
+    coreParts.push(`M${x} ${round2(CENTER - coreOuter)}L${x} ${round2(CENTER + coreOuter)}`);
+  });
+
+  const layers = [
+    { d: highParts.join(""), stroke: HIGH, width: PEAK_WIDTH },
+    { d: midParts.join(""), stroke: MID, width: PEAK_WIDTH },
+    { d: lowParts.join(""), stroke: LOW, width: PEAK_WIDTH },
+    { d: coreParts.join(""), stroke: CORE, width: CORE_WIDTH },
+  ];
 
   return (
     <svg
-      viewBox={`0 0 ${bars.length} 100`}
+      viewBox={`0 0 ${count} 100`}
       preserveAspectRatio="none"
+      overflow="visible"
       role="img"
-      aria-label={`${title} by ${artist}. Bar height is loudness. From the bottom, blue is low frequency, green is mid, and orange is high.`}
-      className="track-waveform block h-24 w-full"
+      aria-label={`${title} by ${artist}. Mirrored sound waveform. Height is loudness around a center line. The bright core is low-frequency energy, green is mid, and orange is the high-frequency tip.`}
+      className="track-waveform block h-28 w-full sm:h-32"
     >
-      <defs>
-        {bars.map((_, index) => {
-          const [lowShare, midShare] = bandShares(bands[index]);
-          const midEnd = lowShare + midShare;
-          const id = `${reactId}-b${index}`;
-          return (
-            <linearGradient
-              key={id}
-              id={id}
-              gradientUnits="objectBoundingBox"
-              x1="0"
-              y1="1"
-              x2="0"
-              y2="0"
-            >
-              <stop offset="0" stopColor={LOW} />
-              <stop offset={lowShare} stopColor={LOW} />
-              <stop offset={lowShare} stopColor={MID} />
-              <stop offset={midEnd} stopColor={MID} />
-              <stop offset={midEnd} stopColor={HIGH} />
-              <stop offset="1" stopColor={HIGH} />
-            </linearGradient>
-          );
-        })}
-      </defs>
-      {bars.map((amplitude, index) => {
-        const height = Math.max(0, Math.min(1, amplitude)) * 100;
-        const id = `${reactId}-b${index}`;
-        return (
-          <g key={id}>
-            <rect x={index} y="0" width="1" height="100" fill="transparent" />
-            <rect
-              x={index + (1 - barWidth) / 2}
-              y={100 - height}
-              width={barWidth}
-              height={height}
-              fill={`url(#${id})`}
-            />
-          </g>
-        );
-      })}
+      <line
+        x1="0"
+        x2={count}
+        y1={CENTER}
+        y2={CENTER}
+        stroke={AXIS}
+        strokeWidth="1"
+        vectorEffect="non-scaling-stroke"
+      />
+      {layers.map((layer) =>
+        layer.d ? (
+          <path
+            key={layer.stroke}
+            d={layer.d}
+            fill="none"
+            stroke={layer.stroke}
+            strokeWidth={layer.width}
+            vectorEffect="non-scaling-stroke"
+            strokeLinecap="butt"
+          />
+        ) : null,
+      )}
     </svg>
   );
 }

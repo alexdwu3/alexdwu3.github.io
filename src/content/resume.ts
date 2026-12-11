@@ -72,14 +72,14 @@ export const caseStudies = [
     href: "/work/dj-crate",
     eyebrow: "01 — Pipeline",
     title: "DJ Crate Pipeline",
-    problem: "Turn about 8,000 Spotify Liked tracks into a Rekordbox USB library without buying songs twice.",
+    problem: "How I turn Spotify discovery into Rekordbox crates, so I can practice instead of prepping a library by hand.",
     skills: ["Data pipeline", "Workflow design", "Product judgment"],
   },
   {
     href: "/work/applied-ai-dashboards",
     eyebrow: "02 — Applied AI",
     title: "Applied AI Workflows & Custom Personal Dashboards",
-    problem: "Rules, approval gates, and purpose-built views on top of Grok Bot, including a live 2026 training log.",
+    problem: "Rules, approval gates, and purpose-built views I designed on top of Grok Bot, including a live 2026 training log.",
     skills: ["Product systems", "Agent workflows", "Dashboard UX"],
   },
 ] as const;
