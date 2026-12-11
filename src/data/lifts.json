@@ -1,0 +1,7933 @@
+[
+  {
+    "id": "l-2026-01-07-000",
+    "date": "2026-01-07",
+    "name": "W (Full)",
+    "min": 51.58,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 15,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 35,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "hip flexor raise",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Assisted Pistol Squats",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-01-09-001",
+    "date": "2026-01-09",
+    "name": "F (upper)",
+    "min": 40.02,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Shoulder Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 30,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 35,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 35,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Stretching",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 600,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-01-12-002",
+    "date": "2026-01-12",
+    "name": "M (Full)",
+    "min": 39,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "hip flexor raise",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Assisted Pistol Squats",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Kettlebell Swing",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Farmers Walk",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": null,
+            "dur": null,
+            "dist": "10 yd"
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": null,
+            "dur": null,
+            "dist": "10 yd"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-01-14-003",
+    "date": "2026-01-14",
+    "name": "W (Full)",
+    "min": 43.15,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Deadlift (Trap bar)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 135,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 165,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 175,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 175,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 175,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 9,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 1,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-01-16-004",
+    "date": "2026-01-16",
+    "name": "F (Full)",
+    "min": 32.5,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "hip flexor raise",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Assisted Pistol Squats",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-01-21-005",
+    "date": "2026-01-21",
+    "name": "W (UPPER)",
+    "min": 35.57,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Shoulder Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 30,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 35,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 35,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Stretching",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 60,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 60,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-01-26-006",
+    "date": "2026-01-26",
+    "name": "home weight vest circuit",
+    "min": 26.57,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Bulgarian Split Squat",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Hanging Leg Raise",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-01-28-007",
+    "date": "2026-01-28",
+    "name": "W (UPPER)",
+    "min": 31.3,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 1,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Shoulder Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 30,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 35,
+            "reps": 9,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-01-30-008",
+    "date": "2026-01-30",
+    "name": "home weight vest circuit",
+    "min": 40.05,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 11,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-02-02-009",
+    "date": "2026-02-02",
+    "name": "M (FULL)",
+    "min": 42,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Deadlift (Trap bar)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 135,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 165,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 185,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 185,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 185,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-02-04-010",
+    "date": "2026-02-04",
+    "name": "W (UPPER)",
+    "min": 48.02,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Shoulder Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 35,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 13,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Stretching",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 60,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 60,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-02-06-011",
+    "date": "2026-02-06",
+    "name": "F (FULL)",
+    "min": 51.03,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "hip flexor raise",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 30,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 30,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 30,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Assisted Pistol Squats",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Kettlebell Swing",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 21,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 21,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Farmers Walk",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": null,
+            "dur": null,
+            "dist": "10 yd"
+          },
+          {
+            "type": "normal",
+            "w": 10,
+            "reps": null,
+            "dur": null,
+            "dist": "10 yd"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-02-09-012",
+    "date": "2026-02-09",
+    "name": "home weight vest circuit",
+    "min": 33.28,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 13,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 13,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 13,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Bulgarian Split Squat",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-02-11-013",
+    "date": "2026-02-11",
+    "name": "home weight vest circuit",
+    "min": 17.17,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 0,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up (Weighted)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 0,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-02-13-014",
+    "date": "2026-02-13",
+    "name": "F (FULL)",
+    "min": 59.68,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 27.5,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "hip flexor raise",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 30,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 30,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 30,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Jump Squat",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Assisted Pistol Squats",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Kettlebell Swing",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 22,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 22,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Farmers Walk",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": null,
+            "dur": null,
+            "dist": "10 yd"
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": null,
+            "dur": null,
+            "dist": "10 yd"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-02-16-015",
+    "date": "2026-02-16",
+    "name": "home weight vest circuit",
+    "min": 54.63,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up (Weighted)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 0,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Bulgarian Split Squat",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 0,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-02-18-016",
+    "date": "2026-02-18",
+    "name": "W (UPPER)",
+    "min": 42.47,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Shoulder Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 35,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-03-02-017",
+    "date": "2026-03-02",
+    "name": "M (FULL)",
+    "min": 38.05,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-03-04-018",
+    "date": "2026-03-04",
+    "name": "W (UPPER)",
+    "min": 24.13,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Shoulder Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 35,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-03-09-019",
+    "date": "2026-03-09",
+    "name": "M (FULL)",
+    "min": 40.58,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Deadlift (Trap bar)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 135,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 185,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 195,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 195,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 65,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-03-18-020",
+    "date": "2026-03-18",
+    "name": "W (UPPER)",
+    "min": 50.05,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Shoulder Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 25,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 14,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 14,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Stretching",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 60,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 60,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-03-25-021",
+    "date": "2026-03-25",
+    "name": "W (UPPER)",
+    "min": 37,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Shoulder Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 35,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 11,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Stretching",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 60,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 60,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-03-27-022",
+    "date": "2026-03-27",
+    "name": "F (FULL)",
+    "min": 30.55,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "hip flexor raise",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Jump Squat",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Assisted Pistol Squats",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-03-30-023",
+    "date": "2026-03-30",
+    "name": "M (FULL)",
+    "min": 42.08,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Deadlift (Trap bar)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 135,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 185,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 205,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Crunch (Machine)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-04-01-024",
+    "date": "2026-04-01",
+    "name": "W (UPPER)",
+    "min": 34,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Shoulder Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 35,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 16,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-04-13-025",
+    "date": "2026-04-13",
+    "name": "M (FULL)",
+    "min": 57,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Deadlift (Trap bar)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 135,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 185,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 205,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 215,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Crunch (Machine)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-04-15-026",
+    "date": "2026-04-15",
+    "name": "W (UPPER)",
+    "min": 25.12,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Shoulder Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-04-20-027",
+    "date": "2026-04-20",
+    "name": "M (FULL)",
+    "min": 48.9,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Deadlift (Trap bar)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 135,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 185,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 205,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-04-22-028",
+    "date": "2026-04-22",
+    "name": "W (UPPER)",
+    "min": 46.47,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Shoulder Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 35,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 40,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Stretching",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 60,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 60,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-04-24-029",
+    "date": "2026-04-24",
+    "name": "F (FULL)",
+    "min": 36.93,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 35,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-04-27-030",
+    "date": "2026-04-27",
+    "name": "M (FULL)",
+    "min": 52.72,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Deadlift (Trap bar)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 135,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 185,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 205,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Crunch (Machine)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-05-04-031",
+    "date": "2026-05-04",
+    "name": "M (FULL)",
+    "min": 53,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Deadlift (Trap bar)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 135,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 185,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 205,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 225,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 235,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-05-11-032",
+    "date": "2026-05-11",
+    "name": "M (FULL)",
+    "min": 55,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Deadlift (Trap bar)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 135,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 185,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 205,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 225,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 235,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 235,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 75,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 75,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Crunch (Machine)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-05-13-033",
+    "date": "2026-05-13",
+    "name": "W (UPPER)",
+    "min": 12.87,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-05-18-034",
+    "date": "2026-05-18",
+    "name": "M (FULL)",
+    "min": 52.03,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 9,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 11,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 9,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Deadlift (Trap bar)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 135,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 185,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 225,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 245,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 245,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Face Pull",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 75,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 75,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-05-22-035",
+    "date": "2026-05-22",
+    "name": "F (FULL)",
+    "min": 159.95,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up (Weighted)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 0,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 35,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Jump Squat",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-06-16-036",
+    "date": "2026-06-16",
+    "name": "F (FULL)",
+    "min": 22.55,
+    "avg": 114,
+    "exercises": [
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 40,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 9,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-06-25-037",
+    "date": "2026-06-25",
+    "name": "M (FULL)",
+    "min": 48.6,
+    "avg": 102,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 11,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chest Dip",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 9,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Deadlift (Trap bar)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 135,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 185,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 185,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 185,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-07-06-038",
+    "date": "2026-07-06",
+    "name": "F (FULL)",
+    "min": 22.13,
+    "avg": 94,
+    "exercises": [
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-07-20-039",
+    "date": "2026-07-20",
+    "name": "8888988899988",
+    "min": 38.93,
+    "avg": 101,
+    "exercises": [
+      {
+        "name": "Lat Pulldown (Cable)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 55,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 105,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 135,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 135,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 20,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Crunch (Machine)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "drop",
+            "w": 110,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-07-27-040",
+    "date": "2026-07-27",
+    "name": "99999999",
+    "min": 65.23,
+    "avg": 111,
+    "exercises": [
+      {
+        "name": "Jumping Jack",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 50,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 50,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Burpee",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Deadlift (Trap bar)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 135,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 185,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 205,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 225,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Lat Pulldown (Cable)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 140,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 140,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 140,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 50,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 55,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 55,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "drop",
+            "w": 20,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Leg Press (Machine)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 190,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 205,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 220,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-08-03-041",
+    "date": "2026-08-03",
+    "name": "just straight bs",
+    "min": 52.8,
+    "avg": 97,
+    "exercises": [
+      {
+        "name": "Jumping Jack",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 50,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Bench Press (Barbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 95,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 115,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 135,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 135,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up",
+        "sets": [
+          {
+            "type": "failure",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Landmine Squat and Press",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 0,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 35,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 80,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Overhead Triceps Extension (Cable)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 22.5,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 22.5,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 22.5,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-08-10-042",
+    "date": "2026-08-10",
+    "name": "birthday swag",
+    "min": 41.22,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 9,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Single Arm Lateral Raise (Cable)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 10,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 10,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 10,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Diamond Push Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-08-14-043",
+    "date": "2026-08-14",
+    "name": "W (UPPER)",
+    "min": 42.95,
+    "avg": 101,
+    "exercises": [
+      {
+        "name": "Jumping Jack",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 50,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Smith Machine)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 50,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 70,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 70,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 70,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Lat Pulldown (Cable)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 140,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Cable Row - V Grip (Cable)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 125,
+            "reps": 9,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Triceps Pushdown",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 60,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Bicep Curl (Cable)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-08-26-044",
+    "date": "2026-08-26",
+    "name": "20 min ub",
+    "min": 22.98,
+    "avg": 130,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Jumping Jack",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Sit Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-09-02-045",
+    "date": "2026-09-02",
+    "name": "tommy genesis 2",
+    "min": 29.17,
+    "avg": 138,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Squat (Bodyweight)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Bicep Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Stretching",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 420,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-09-05-046",
+    "date": "2026-09-05",
+    "name": "20 min ub",
+    "min": 24.28,
+    "avg": 131,
+    "exercises": [
+      {
+        "name": "Jumping Jack",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 50,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Squat (Bodyweight)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-09-18-047",
+    "date": "2026-09-18",
+    "name": "20 min ub",
+    "min": 23.2,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Squat (Bodyweight)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-09-22-048",
+    "date": "2026-09-22",
+    "name": "prerun",
+    "min": 17,
+    "avg": 117,
+    "exercises": [
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 9,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-09-28-049",
+    "date": "2026-09-28",
+    "name": "Afternoon workout 💪",
+    "min": 26.98,
+    "avg": 108,
+    "exercises": [
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-10-01-050",
+    "date": "2026-10-01",
+    "name": "upper + stretch",
+    "min": 69.22,
+    "avg": 101,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 2,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Stretching",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 480,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-10-07-051",
+    "date": "2026-10-07",
+    "name": "Evening workout 🏋️",
+    "min": 12.82,
+    "avg": 119,
+    "exercises": [
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-10-09-052",
+    "date": "2026-10-09",
+    "name": "Morning workout ☀️",
+    "min": 23.9,
+    "avg": 102,
+    "exercises": [
+      {
+        "name": "plyometrics",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-10-27-053",
+    "date": "2026-10-27",
+    "name": "lift",
+    "min": 39.63,
+    "avg": 104,
+    "exercises": [
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 45,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Rowing Machine",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 720,
+            "dist": "1.2 mi"
+          }
+        ]
+      },
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Decline Crunch",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-11-09-054",
+    "date": "2026-11-09",
+    "name": "UPPER (A)",
+    "min": 55.77,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Incline Bench Press (Dumbbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 40,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 50,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Seated Incline Curl (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 6,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 25,
+            "reps": 4,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Lateral Raise (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 10,
+            "reps": 12,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 15,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 15,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Skullcrusher (Dumbbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 10,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 15,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 15,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-11-17-055",
+    "date": "2026-11-17",
+    "name": "20 min ub",
+    "min": 27.07,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 16,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 20,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-11-28-056",
+    "date": "2026-11-28",
+    "name": "there is a different life",
+    "min": 20.9,
+    "avg": 111,
+    "exercises": [
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 8,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 7,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 16,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 16,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 17,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Stretching",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 300,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-11-29-057",
+    "date": "2026-11-29",
+    "name": "20 min ub",
+    "min": 22.5,
+    "avg": 142,
+    "exercises": [
+      {
+        "name": "Jumping Jack",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 30,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 10,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Squat (Bodyweight)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 13,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Chin Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l-2026-11-30-058",
+    "date": "2026-11-30",
+    "name": "20 min ub",
+    "min": 57.52,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Stretching",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": null,
+            "dur": 300,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Pull Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 3,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Push Up",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 15,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
+  }
+]
