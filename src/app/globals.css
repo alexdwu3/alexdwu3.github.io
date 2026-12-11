@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: #0b0c0f;
+  --color-panel: #14161c;
+  --color-panel-2: #1c1f28;
+  --color-line: #313643;
+  --color-ink: #f6f3ec;
+  --color-muted: #d2cdc2;
+  --color-meta: #b7b2a6;
+  --color-low: #5b93ff;
+  --color-mid: #3dce8a;
+  --color-high: #ff5d3a;
+  --color-amber: #f0b429;
+  --color-teal: #3dcec0;
+  --color-violet: #c084fc;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Let horizontal scrollers shrink inside grids instead of widening the page. */
+main .grid > * {
+  min-width: 0;
+}
+
+::selection {
+  background: #9ec0ff;
+  color: #0b0c0f;
+}
+
+:focus-visible {
+  outline: 2px solid #9ec0ff;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
