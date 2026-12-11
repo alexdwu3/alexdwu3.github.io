@@ -6,10 +6,7 @@ export function SiteFooter() {
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-5 py-10 sm:px-8 md:flex-row md:items-end md:justify-between">
         <div>
           <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Contact</p>
-          <p className="mt-3 text-lg text-ink">
-            {site.location}
-          </p>
-          <a className="mt-2 inline-block text-low underline decoration-line underline-offset-4" href={`mailto:${site.email}`}>
+          <a className="mt-3 inline-block text-lg text-ink underline decoration-line underline-offset-4" href={`mailto:${site.email}`}>
             {site.email}
           </a>
         </div>

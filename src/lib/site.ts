@@ -8,9 +8,8 @@ export const site = {
   githubHandle: "alexdwu3",
   linkedin: "https://www.linkedin.com/in/alexdwu3/",
   auxjack: "https://github.com/alexdwu3/auxjack-the-ripper",
-  location: "Atlanta",
   headline: "Product engineer building polished products and AI\u2011native tools.",
-  support: "Senior Software Engineer at AT&T. I lead a team of three engineers.",
+  support: "Senior Software Engineer at AT&T. I lead a team of 5 engineers.",
   description:
     "I am a product engineer and a Senior Software Engineer at AT&T. This site is the work I actually use: a DJ crate pipeline, applied AI workflows, and a 2026 training dashboard.",
 } as const;

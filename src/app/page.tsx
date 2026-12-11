@@ -11,10 +11,7 @@ export default function Home() {
     <>
       <section className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-16 sm:px-8 md:py-24 lg:grid-cols-[minmax(0,1.2fr)_minmax(260px,0.8fr)] lg:items-end">
         <div>
-          <p className="font-mono text-[11px] tracking-[0.18em] text-meta uppercase">
-            {site.location}
-          </p>
-          <h1 className="mt-4 max-w-3xl text-4xl font-medium tracking-tight text-ink sm:text-5xl md:text-6xl md:leading-[1.05]">
+          <h1 className="max-w-3xl text-4xl font-medium tracking-tight text-ink sm:text-5xl md:text-6xl md:leading-[1.05]">
             {site.headline}
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">{site.support}</p>
@@ -63,7 +60,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="work" className="scroll-mt-24 border-t border-line">
+      <section id="work" className="scroll-mt-32 border-t border-line sm:scroll-mt-24">
         <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
           <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">01 — Lab</p>
           <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Building my DJ crate.</h2>
@@ -83,7 +80,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="training" className="scroll-mt-24 border-t border-line">
+      <section id="training" className="scroll-mt-32 border-t border-line sm:scroll-mt-24">
         <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
           <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">02 — 2026 training</p>
           <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Yearly workout breakdown.</h2>
@@ -97,7 +94,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="experience" className="scroll-mt-24 border-t border-line">
+      <section id="experience" className="scroll-mt-32 border-t border-line sm:scroll-mt-24">
         <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
           <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">03 — Experience</p>
           <div className="mt-3 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
@@ -167,7 +164,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="about" className="scroll-mt-24 border-t border-line">
+      <section id="about" className="scroll-mt-32 border-t border-line sm:scroll-mt-24">
         <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
           <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">04 — About</p>
           <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Currently building, training, and playing.</h2>
@@ -178,7 +175,7 @@ export default function Home() {
           />
           <div className="mt-8 max-w-2xl space-y-4 text-base leading-7 text-muted">
             <p>
-              I am a senior software engineer at AT&T. I lead a team of three and design developer-facing products: a
+              I am a senior software engineer at AT&T. I lead a team of 5 and design developer-facing products: a
               release-management portal, self-service onboarding, and the first internal adoption of a new CI/CD platform.
             </p>
             <p>
