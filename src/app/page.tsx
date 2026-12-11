@@ -11,7 +11,7 @@ export default function Home() {
       <section className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-16 sm:px-8 md:py-24 lg:grid-cols-[minmax(0,1.2fr)_minmax(260px,0.8fr)] lg:items-end">
         <div>
           <p className="font-mono text-[11px] tracking-[0.18em] text-meta uppercase">
-            {site.location} · open to {site.openTo}
+            {site.location}
           </p>
           <h1 className="mt-4 max-w-3xl text-4xl font-medium tracking-tight text-ink sm:text-5xl md:text-6xl md:leading-[1.05]">
             {site.headline}
@@ -195,8 +195,8 @@ export default function Home() {
               CI/CD platform.
             </p>
             <p>
-              He is aiming at UX-heavy product engineering and design-engineering roles in NYC or remote. This site
-              is the part a resume bullet cannot show: the decisions, the interaction, and the tools he actually uses.
+              This site is the part a resume bullet cannot show: the decisions, the interaction, and the tools he
+              actually uses.
             </p>
           </div>
           <p className="mt-8 max-w-2xl rounded-2xl border border-line bg-panel px-4 py-4 font-mono text-sm leading-6 text-ink">

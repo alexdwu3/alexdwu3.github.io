@@ -8,7 +8,6 @@ export function SiteFooter() {
           <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Contact</p>
           <p className="mt-3 text-lg text-ink">
             {site.location}
-            <span className="text-meta"> · open to {site.openTo}</span>
           </p>
           <a className="mt-2 inline-block text-low underline decoration-line underline-offset-4" href={`mailto:${site.email}`}>
             {site.email}

@@ -17,7 +17,7 @@ const contributions = [
     n: "01",
     title: "Domain boundaries and routing",
     detail:
-      "Separate specialist areas for training, money, the DJ library, and career, with routing so a request reaches the right one, and one combined daily briefing instead of separate updates.",
+      "Separate specialist areas for training, money, and the DJ library, with routing so a request reaches the right one, and one combined daily briefing instead of separate updates.",
   },
   {
     n: "02",
@@ -29,7 +29,7 @@ const contributions = [
     n: "03",
     title: "Specs and triage rules",
     detail:
-      "Recurring work gets a written spec so the result stays consistent. Job-search filters are NYC and remote only, with a salary floor he set. The dollar floor is not published here.",
+      "Recurring work gets a written spec so the result stays consistent. Filters are explicit, and private thresholds stay off this page.",
   },
   {
     n: "04",
@@ -74,7 +74,7 @@ export default function AppliedAiPage() {
       <div className="mt-12 grid gap-10 border-t border-line pt-10 lg:grid-cols-[180px_minmax(0,1fr)]">
         <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Problem</h2>
         <p className="max-w-3xl text-base leading-7 text-muted">
-          Training, money, DJing, travel, and a job search each lived in a different tool. He wanted one place to ask for
+          Training, money, DJing, and travel each lived in a different tool. He wanted one place to ask for
           something and get back a clear, purpose-built view of his own data.
         </p>
       </div>
