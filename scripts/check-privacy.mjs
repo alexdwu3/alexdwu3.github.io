@@ -42,6 +42,26 @@ if (activities.some((activity) => activity.url) || lifts.some((session) => sessi
   failures.push("public workout JSON includes a url or a raw Strava id");
 }
 
+const topTrack = JSON.parse(fs.readFileSync(path.join(root, "src/data/top-track.json"), "utf8"));
+const topTrackText = JSON.stringify(topTrack);
+if (topTrack.bars?.length !== 96 || topTrack.bands?.length !== 96) {
+  failures.push("top-track.json should contain 96 waveform bars and 96 frequency bands");
+}
+if (/previewUrl|previewFile|artworkUrl|\/tmp\//.test(topTrackText)) {
+  failures.push("top-track.json includes a preview path, signed url, or artwork url");
+}
+if (
+  topTrack.track?.title !== "Highway Patrol" ||
+  topTrack.track?.artist !== "Yung Lean" ||
+  topTrack.track?.scrobbles !== 30 ||
+  topTrack.track?.lastfmUrl !== "https://www.last.fm/music/Yung+Lean/_/Highway+Patrol"
+) {
+  failures.push("top-track.json does not match the fetched Last.fm top track");
+}
+if (topTrack.bands?.some((band) => typeof band.low !== "number" || typeof band.mid !== "number" || typeof band.high !== "number")) {
+  failures.push("top-track.json bands are missing low, mid, or high energy");
+}
+
 if (failures.length) {
   console.error(failures.join("\n"));
   process.exit(1);

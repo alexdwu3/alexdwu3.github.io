@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { DjPhoto } from "@/components/DjPhoto";
 import { PipelineStepper } from "@/components/PipelineStepper";
-import { Waveform } from "@/components/Waveform";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -29,17 +29,18 @@ export default function DjCratePage() {
         </Link>
         <span> / 01</span>
       </p>
-      <div className="mt-6 grid items-end gap-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(200px,0.7fr)]">
-        <div>
-          <h1 className="max-w-3xl text-4xl tracking-tight text-ink md:text-5xl">DJ Crate Pipeline</h1>
-          <p className="mt-5 max-w-2xl text-lg leading-8 text-muted">
-            A buying rule for a large Spotify library: what gets purchased, what waits, and what is good enough to DJ with.
-          </p>
-        </div>
-        <div className="rounded-3xl border border-line bg-panel p-4">
-          <Waveform bars={36} className="h-16 w-full" />
-        </div>
+      <div className="mt-6 max-w-3xl">
+        <h1 className="text-4xl tracking-tight text-ink md:text-5xl">DJ Crate Pipeline</h1>
+        <p className="mt-5 max-w-2xl text-lg leading-8 text-muted">
+          A buying rule for a large Spotify library: what gets purchased, what waits, and what is good enough to DJ with.
+        </p>
       </div>
+      <DjPhoto
+        className="mt-10 max-w-3xl"
+        caption="Outdoor set · Pioneer CDJs"
+        sizes="(min-width: 768px) 768px, 100vw"
+        priority
+      />
 
       <div className="mt-12 grid gap-10 border-t border-line pt-10 lg:grid-cols-[180px_minmax(0,1fr)]">
         <h2 className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Problem</h2>
