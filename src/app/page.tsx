@@ -88,8 +88,8 @@ export default function Home() {
           <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">02 — 2026 training</p>
           <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Yearly workout breakdown.</h2>
           <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
-            I use an agent to structure and track all my workouts. It builds the weekly plan, logs sessions from Garmin
-            and Strava, and keeps the volume and targets on track.
+            I use an agent to structure and track all my workouts. It pulls my Garmin, Strava, and Hevy lifting data to
+            build the weekly plan, and dynamically adjusts sessions based on sleep and HRV.
           </p>
           <div className="mt-8">
             <WorkoutPreview />

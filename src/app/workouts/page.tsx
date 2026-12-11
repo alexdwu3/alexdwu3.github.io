@@ -26,8 +26,8 @@ export default function WorkoutsPage() {
         sessions. Built as a dark, filterable view of that log.
       </p>
       <p className="mt-4 mb-6 max-w-2xl text-base leading-7 text-muted">
-        I use an agent to structure and track all my workouts. It builds the weekly plan, logs sessions from Garmin and
-        Strava, and keeps the volume and targets on track.
+        I use an agent to structure and track all my workouts. It pulls my Garmin, Strava, and Hevy lifting data to
+        build the weekly plan, and dynamically adjusts sessions based on sleep and HRV.
       </p>
       <WorkoutDashboard links={links} />
     </div>
