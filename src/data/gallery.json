@@ -7,6 +7,8 @@
     "sourceWidth": 1599,
     "sourceHeight": 1060,
     "aspectRatio": 1.5085,
+    "sharpness": 301.4,
+    "tier": "featured",
     "date": "2026-12-15",
     "caption": null
   },
@@ -18,6 +20,8 @@
     "sourceWidth": 2000,
     "sourceHeight": 1326,
     "aspectRatio": 1.5083,
+    "sharpness": 192.7,
+    "tier": "featured",
     "date": "2026-12-15",
     "caption": null
   },
@@ -29,6 +33,8 @@
     "sourceWidth": 2000,
     "sourceHeight": 1326,
     "aspectRatio": 1.5083,
+    "sharpness": 233.9,
+    "tier": "featured",
     "date": "2026-12-15",
     "caption": null
   },
@@ -40,6 +46,8 @@
     "sourceWidth": 1863,
     "sourceHeight": 1142,
     "aspectRatio": 1.6313,
+    "sharpness": 21.5,
+    "tier": "standard",
     "date": "2026-12-06",
     "caption": null
   },
@@ -51,6 +59,8 @@
     "sourceWidth": 2000,
     "sourceHeight": 1375,
     "aspectRatio": 1.4545,
+    "sharpness": 140.2,
+    "tier": "featured",
     "date": "2026-11-02",
     "caption": null
   },
@@ -62,6 +72,8 @@
     "sourceWidth": 1500,
     "sourceHeight": 2000,
     "aspectRatio": 0.75,
+    "sharpness": 110.7,
+    "tier": "compact",
     "date": "2026-10-10",
     "caption": null
   },
@@ -73,6 +85,8 @@
     "sourceWidth": 2000,
     "sourceHeight": 1500,
     "aspectRatio": 1.3333,
+    "sharpness": 92.2,
+    "tier": "standard",
     "date": "2026-06-03",
     "caption": null
   }
