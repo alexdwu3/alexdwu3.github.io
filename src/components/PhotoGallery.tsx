@@ -2,7 +2,14 @@
 
 import Image from "next/image";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
-import { formatGalleryDate, type GalleryPhoto } from "@/lib/gallery";
+import {
+  formatGalleryDate,
+  galleryImageClass,
+  galleryPhotoTier,
+  galleryTileClass,
+  galleryTileSizes,
+  type GalleryPhoto,
+} from "@/lib/gallery";
 
 type PhotoGalleryProps = {
   photos: GalleryPhoto[];
@@ -86,26 +93,30 @@ export function PhotoGallery({ photos }: PhotoGalleryProps) {
       <ul className="columns-1 gap-4 sm:columns-2 lg:columns-3">
         {photos.map((photo, index) => {
           const dateLabel = formatGalleryDate(photo.date);
+          const tier = galleryPhotoTier(photo, photos);
+          const compact = tier === "compact";
           return (
-            <li key={photo.id} className="mb-4 break-inside-avoid">
+            <li key={photo.id} className={`mb-4 break-inside-avoid ${galleryTileClass(tier)}`}>
               <button
                 type="button"
                 onClick={(event) => {
                   lastTriggerRef.current = event.currentTarget;
                   setActiveIndex(index);
                 }}
-                className="group block w-full overflow-hidden rounded-3xl border border-line bg-panel text-left transition-colors duration-200 hover:border-low"
+                className={`group block overflow-hidden rounded-3xl border border-line bg-panel text-left transition-colors duration-200 hover:border-low ${
+                  compact ? "w-fit max-w-full" : "w-full"
+                }`}
               >
                 <Image
                   src={photo.src}
                   alt={photo.caption || (dateLabel ? `Photo from ${dateLabel}` : "Gallery photo")}
                   width={photo.width}
                   height={photo.height}
-                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                  className="h-auto w-full transition duration-300 group-hover:brightness-110"
+                  sizes={galleryTileSizes(tier)}
+                  className={`${galleryImageClass(tier)} transition duration-300 group-hover:brightness-110`}
                 />
                 {(photo.caption || dateLabel) && (
-                  <span className="block border-t border-line px-4 py-3">
+                  <span className={`block border-t border-line ${compact ? "px-3 py-2" : "px-4 py-3"}`}>
                     {photo.caption ? <span className="block text-sm leading-6 text-ink">{photo.caption}</span> : null}
                     {dateLabel ? (
                       <span className="mt-1 block font-mono text-[11px] tracking-[0.12em] text-meta uppercase">

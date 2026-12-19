@@ -51,9 +51,34 @@ if (fs.existsSync(galleryPath)) {
     failures.push("gallery.json includes an iCloud URL, download URL, or location field");
   }
   for (const photo of gallery) {
-    const keys = Object.keys(photo).sort().join(",");
-    if (keys !== "aspectRatio,caption,date,height,id,src,width") {
+    const allowed = new Set([
+      "aspectRatio",
+      "caption",
+      "date",
+      "height",
+      "id",
+      "sharpness",
+      "sourceHeight",
+      "sourceWidth",
+      "src",
+      "tier",
+      "width",
+    ]);
+    const keys = Object.keys(photo);
+    if (keys.some((key) => !allowed.has(key))) {
       failures.push(`gallery.json photo ${photo.id ?? "?"} has unexpected fields`);
+    }
+    for (const required of ["aspectRatio", "caption", "date", "height", "id", "sourceHeight", "sourceWidth", "src", "width"]) {
+      if (!(required in photo)) failures.push(`gallery.json photo ${photo.id ?? "?"} is missing ${required}`);
+    }
+    if (typeof photo.sourceWidth !== "number" || typeof photo.sourceHeight !== "number") {
+      failures.push(`gallery.json photo ${photo.id ?? "?"} is missing source dimensions`);
+    }
+    if ("sharpness" in photo && typeof photo.sharpness !== "number") {
+      failures.push(`gallery.json photo ${photo.id ?? "?"} has an invalid sharpness`);
+    }
+    if ("tier" in photo && photo.tier !== "featured" && photo.tier !== "standard" && photo.tier !== "compact") {
+      failures.push(`gallery.json photo ${photo.id ?? "?"} has an invalid tier`);
     }
     if (typeof photo.src !== "string" || !photo.src.startsWith("/gallery/") || !photo.src.endsWith(".webp")) {
       failures.push(`gallery.json photo ${photo.id ?? "?"} has an unexpected src`);

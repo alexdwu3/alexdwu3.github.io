@@ -251,6 +251,25 @@ function candidateSources(masterFields) {
     .filter((candidate) => candidate.url);
 }
 
+async function measureSharpness(buffer) {
+  const { data, info } = await sharp(buffer).greyscale().raw().toBuffer({ resolveWithObject: true });
+  let sum = 0;
+  let sumSq = 0;
+  let count = 0;
+  for (let y = 1; y < info.height - 1; y += 2) {
+    for (let x = 1; x < info.width - 1; x += 2) {
+      const i = y * info.width + x;
+      const lap = Math.abs(4 * data[i] - data[i - 1] - data[i + 1] - data[i - info.width] - data[i + info.width]);
+      sum += lap;
+      sumSq += lap * lap;
+      count += 1;
+    }
+  }
+  if (!count) return 0;
+  const mean = sum / count;
+  return Number((sumSq / count - mean * mean).toFixed(1));
+}
+
 async function decodeToRaster(buffer, fileType) {
   if (isHeicBuffer(buffer, fileType)) {
     try {
@@ -276,8 +295,11 @@ async function processPhoto(photo) {
     try {
       const downloaded = await downloadBuffer(source.url);
       const raster = await decodeToRaster(downloaded, source.type);
-      const output = await sharp(raster, { failOn: "none" })
-        .rotate()
+      const oriented = await sharp(raster, { failOn: "none" }).rotate().toBuffer();
+      const sourceMeta = await sharp(oriented).metadata();
+      if (!sourceMeta.width || !sourceMeta.height) throw new Error("source image is missing dimensions");
+
+      const output = await sharp(oriented)
         .resize({
           width: MAX_EDGE,
           height: MAX_EDGE,
@@ -298,7 +320,10 @@ async function processPhoto(photo) {
         src: `/gallery/${photo.id}.webp`,
         width: meta.width,
         height: meta.height,
+        sourceWidth: sourceMeta.width,
+        sourceHeight: sourceMeta.height,
         aspectRatio: Number((meta.width / meta.height).toFixed(4)),
+        sharpness: await measureSharpness(output),
         date: photo.date,
         caption: photo.caption,
         buffer: output,
@@ -347,12 +372,15 @@ async function writeGallery(processed) {
       }
     }
 
-    const manifest = processed.map(({ id, src, width, height, aspectRatio, date, caption }) => ({
+    const manifest = processed.map(({ id, src, width, height, sourceWidth, sourceHeight, aspectRatio, sharpness, date, caption }) => ({
       id,
       src,
       width,
       height,
+      sourceWidth,
+      sourceHeight,
       aspectRatio,
+      sharpness,
       date,
       caption,
     }));

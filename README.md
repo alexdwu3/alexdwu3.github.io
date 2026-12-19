@@ -30,7 +30,8 @@ npm run sync:gallery
 | `/work/applied-ai-dashboards` | Applied AI workflows and the live workout breakdown |
 | `/workouts` | Full 2026 workout breakdown |
 | `/workouts/2026` | Redirects to `/workouts` |
-| `/photos` | Public photo gallery synced from a shared album |
+| `/gallery` | Public photo gallery synced from a shared album |
+| `/photos` | Redirects to `/gallery` |
 | `/resume.pdf` | Resume download |
 
 ## Deploy on GitHub Pages

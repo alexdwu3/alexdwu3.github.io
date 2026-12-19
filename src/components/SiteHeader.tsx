@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 const links = [
   { href: "/#work", label: "Work", section: "work", match: "/work" },
   { href: "/workouts", label: "Workouts", section: "training", match: "/workouts" },
-  { href: "/photos", label: "Photos", section: "photos", match: "/photos" },
+  { href: "/gallery", label: "Gallery", section: "gallery", match: "/gallery" },
   { href: "/#experience", label: "Experience", section: "experience", match: null },
   { href: "/#about", label: "About", section: "about", match: "/about" },
 ] as const;
@@ -180,7 +180,10 @@ export function SiteHeader() {
           className="order-3 flex w-full min-w-0 flex-wrap items-center gap-x-3 gap-y-2 sm:order-2 sm:ml-auto sm:w-auto sm:gap-x-4"
         >
           {links.map((link) => {
-            const current = onHome ? section === link.section : link.match !== null && pathMatches(pathname, link.match);
+            const current = onHome
+              ? section === link.section
+              : link.match !== null &&
+                (pathMatches(pathname, link.match) || (link.href === "/gallery" && pathMatches(pathname, "/photos")));
             return (
               <Link
                 key={link.href}
