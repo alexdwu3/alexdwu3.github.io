@@ -42,6 +42,25 @@ if (activities.some((activity) => activity.url) || lifts.some((session) => sessi
   failures.push("public workout JSON includes a url or a raw Strava id");
 }
 
+const galleryPath = path.join(root, "src/data/gallery.json");
+if (fs.existsSync(galleryPath)) {
+  const galleryText = fs.readFileSync(galleryPath, "utf8");
+  const gallery = JSON.parse(galleryText);
+  if (!Array.isArray(gallery)) failures.push("gallery.json should be an array of photos");
+  if (/icloud\.com|downloadURL|GPS|latitude|longitude|locationEnc/i.test(galleryText)) {
+    failures.push("gallery.json includes an iCloud URL, download URL, or location field");
+  }
+  for (const photo of gallery) {
+    const keys = Object.keys(photo).sort().join(",");
+    if (keys !== "aspectRatio,caption,date,height,id,src,width") {
+      failures.push(`gallery.json photo ${photo.id ?? "?"} has unexpected fields`);
+    }
+    if (typeof photo.src !== "string" || !photo.src.startsWith("/gallery/") || !photo.src.endsWith(".webp")) {
+      failures.push(`gallery.json photo ${photo.id ?? "?"} has an unexpected src`);
+    }
+  }
+}
+
 const topTrack = JSON.parse(fs.readFileSync(path.join(root, "src/data/top-track.json"), "utf8"));
 const topTrackText = JSON.stringify(topTrack);
 if (topTrack.bars?.length !== 360 || topTrack.bands?.length !== 360) {

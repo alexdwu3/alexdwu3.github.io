@@ -9,6 +9,7 @@ import { site } from "@/lib/site";
 const links = [
   { href: "/#work", label: "Work", section: "work", match: "/work" },
   { href: "/workouts", label: "Workouts", section: "training", match: "/workouts" },
+  { href: "/photos", label: "Photos", section: "photos", match: "/photos" },
   { href: "/#experience", label: "Experience", section: "experience", match: null },
   { href: "/#about", label: "About", section: "about", match: "/about" },
 ] as const;

@@ -15,6 +15,7 @@ Open [http://localhost:3000](http://localhost:3000).
 npm run lint
 npm run check
 npm run build
+npm run sync:gallery
 ```
 
 `npm run build` writes a static export to `./out`. Preview that folder with any static file server.
@@ -28,11 +29,14 @@ npm run build
 | `/work/applied-ai-dashboards` | Applied AI workflows and the live workout breakdown |
 | `/workouts` | Full 2026 workout breakdown |
 | `/workouts/2026` | Redirects to `/workouts` |
+| `/photos` | Public photo gallery synced from a shared album |
 | `/resume.pdf` | Resume download |
 
 ## Deploy on GitHub Pages
 
 Pushes to `main` run [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). The workflow installs dependencies, runs `npm run build`, and deploys the `./out` directory to [https://alexdwu3.github.io](https://alexdwu3.github.io).
+
+[`.github/workflows/sync-gallery.yml`](.github/workflows/sync-gallery.yml) refreshes the photo gallery from the public shared album every 6 hours, and can also be run manually. When that workflow commits new gallery files, the Pages deploy runs from `workflow_run` because commits made with `GITHUB_TOKEN` do not retrigger `on: push`.
 
 One-time setup: on GitHub, open Settings → Pages → Build and deployment → Source and choose **GitHub Actions**. The workflow can publish only after Pages uses GitHub Actions rather than a branch.
 

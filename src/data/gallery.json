@@ -1,0 +1,65 @@
+[
+  {
+    "id": "182D7977-1C35-40CE-B332-B58EDDC19FE0",
+    "src": "/gallery/182D7977-1C35-40CE-B332-B58EDDC19FE0.webp",
+    "width": 1599,
+    "height": 1060,
+    "aspectRatio": 1.5085,
+    "date": "2026-12-15",
+    "caption": null
+  },
+  {
+    "id": "B8081B5C-F5A5-4380-A50A-82341D1C48E4",
+    "src": "/gallery/B8081B5C-F5A5-4380-A50A-82341D1C48E4.webp",
+    "width": 2000,
+    "height": 1326,
+    "aspectRatio": 1.5083,
+    "date": "2026-12-15",
+    "caption": null
+  },
+  {
+    "id": "59DDFDB6-2ED6-4A55-9C33-82269C6F92C2",
+    "src": "/gallery/59DDFDB6-2ED6-4A55-9C33-82269C6F92C2.webp",
+    "width": 2000,
+    "height": 1326,
+    "aspectRatio": 1.5083,
+    "date": "2026-12-15",
+    "caption": null
+  },
+  {
+    "id": "218255F3-288D-45C7-9876-071D326DC3A1",
+    "src": "/gallery/218255F3-288D-45C7-9876-071D326DC3A1.webp",
+    "width": 1863,
+    "height": 1142,
+    "aspectRatio": 1.6313,
+    "date": "2026-12-06",
+    "caption": null
+  },
+  {
+    "id": "C047D883-FD2B-4D40-9902-976DA33CB8A1",
+    "src": "/gallery/C047D883-FD2B-4D40-9902-976DA33CB8A1.webp",
+    "width": 2000,
+    "height": 1375,
+    "aspectRatio": 1.4545,
+    "date": "2026-11-02",
+    "caption": null
+  },
+  {
+    "id": "4246598C-C8F0-4AAF-817D-771FEF459D0D",
+    "src": "/gallery/4246598C-C8F0-4AAF-817D-771FEF459D0D.webp",
+    "width": 1500,
+    "height": 2000,
+    "aspectRatio": 0.75,
+    "date": "2026-10-10",
+    "caption": null
+  },
+  {
+    "id": "7BB20509-D04C-41AF-9F4F-1E3175CFA03A",
+    "src": "/gallery/7BB20509-D04C-41AF-9F4F-1E3175CFA03A.webp",
+    "width": 2000,
+    "height": 1500,
+    "aspectRatio": 1.3333,
+    "date": "2026-06-03",
+    "caption": null
+  }
+]
