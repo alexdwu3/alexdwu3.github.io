@@ -47,6 +47,7 @@ export function TrackWaveform({
   artist,
   progress = 0,
   seekable = false,
+  compact = false,
   onSeek,
 }: {
   bars: readonly number[];
@@ -54,6 +55,7 @@ export function TrackWaveform({
   artist: string;
   progress?: number;
   seekable?: boolean;
+  compact?: boolean;
   onSeek?: (ratio: number) => void;
 }) {
   const frameRef = useRef<HTMLDivElement>(null);
@@ -120,7 +122,7 @@ export function TrackWaveform({
   return (
     <div
       ref={frameRef}
-      className={`mt-6 ${seekable ? "cursor-pointer touch-none" : ""}`}
+      className={`${compact ? "mt-4" : "mt-6"} ${seekable ? "cursor-pointer touch-none" : ""}`}
       role={seekable ? "slider" : undefined}
       tabIndex={seekable ? 0 : undefined}
       aria-label={seekable ? `Seek ${title} preview` : undefined}
@@ -137,7 +139,7 @@ export function TrackWaveform({
         role={seekable ? "presentation" : "img"}
         aria-hidden={seekable ? true : undefined}
         aria-label={seekable ? undefined : `${title} by ${artist}. Mirrored waveform of the track.`}
-        className="block h-36 w-full sm:h-40"
+        className={`block w-full ${compact ? "h-20 sm:h-24" : "h-36 sm:h-40"}`}
       >
         <defs>
           <linearGradient id={gradientId} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="100">

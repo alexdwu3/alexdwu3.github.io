@@ -41,7 +41,7 @@ function PauseIcon() {
   );
 }
 
-export function TopTrack({ className = "" }: { className?: string }) {
+export function TopTrack({ className = "", compact = false }: { className?: string; compact?: boolean }) {
   const { track } = topTrack;
   const previewUrl = readPreviewUrl("previewUrl" in topTrack ? topTrack.previewUrl : null);
   const periodLabel = PERIOD_LABEL[topTrack.period] ?? topTrack.period;
@@ -118,7 +118,7 @@ export function TopTrack({ className = "" }: { className?: string }) {
   return (
     <section
       aria-label={`${periodLabel} top track`}
-      className={`min-w-0 rounded-3xl border border-line bg-panel px-5 py-5 sm:px-6 ${className}`}
+      className={`min-w-0 rounded-3xl border border-line bg-panel ${compact ? "px-5 py-4" : "px-5 py-5 sm:px-6"} ${className}`}
     >
       <div className="flex items-start justify-between gap-4">
         <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Top track · {periodLabel}</p>
@@ -152,9 +152,10 @@ export function TopTrack({ className = "" }: { className?: string }) {
         artist={track.artist}
         progress={progress}
         seekable={previewReady && Boolean(previewUrl)}
+        compact={compact}
         onSeek={previewReady && previewUrl ? seekTo : undefined}
       />
-      <div className="mt-5 flex items-baseline justify-between gap-4">
+      <div className={`${compact ? "mt-4" : "mt-5"} flex items-baseline justify-between gap-4`}>
         <p>
           <a
             {...lastfm}
