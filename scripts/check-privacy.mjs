@@ -52,8 +52,11 @@ if (fs.existsSync(galleryPath)) {
   }
   for (const photo of gallery) {
     const keys = Object.keys(photo).sort().join(",");
-    if (keys !== "aspectRatio,caption,date,height,id,src,width") {
+    if (keys !== "aspectRatio,caption,date,height,id,sourceHeight,sourceWidth,src,width") {
       failures.push(`gallery.json photo ${photo.id ?? "?"} has unexpected fields`);
+    }
+    if (typeof photo.sourceWidth !== "number" || typeof photo.sourceHeight !== "number") {
+      failures.push(`gallery.json photo ${photo.id ?? "?"} is missing source dimensions`);
     }
     if (typeof photo.src !== "string" || !photo.src.startsWith("/gallery/") || !photo.src.endsWith(".webp")) {
       failures.push(`gallery.json photo ${photo.id ?? "?"} has an unexpected src`);

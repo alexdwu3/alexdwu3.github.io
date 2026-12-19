@@ -2,13 +2,60 @@
 
 import Image from "next/image";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
-import { formatGalleryDate, type GalleryPhoto } from "@/lib/gallery";
+import {
+  formatGalleryDate,
+  galleryGridClass,
+  planEditorialTiles,
+  planMagazineLayout,
+  planMosaicTiles,
+  type GalleryLayout,
+  type GalleryPhoto,
+  type GalleryTilePlan,
+} from "@/lib/gallery";
 
 type PhotoGalleryProps = {
   photos: GalleryPhoto[];
+  layout: GalleryLayout;
 };
 
-export function PhotoGallery({ photos }: PhotoGalleryProps) {
+function GalleryTile({
+  tile,
+  onOpen,
+}: {
+  tile: GalleryTilePlan;
+  onOpen: (index: number, trigger: HTMLButtonElement) => void;
+}) {
+  const { photo, index, compact } = tile;
+  const dateLabel = formatGalleryDate(photo.date);
+  return (
+    <button
+      type="button"
+      onClick={(event) => onOpen(index, event.currentTarget)}
+      className={`group block overflow-hidden rounded-3xl border border-line bg-panel text-left transition-colors duration-200 hover:border-low ${
+        compact ? "w-fit max-w-full" : "w-full"
+      }`}
+    >
+      <Image
+        src={photo.src}
+        alt={photo.caption || (dateLabel ? `Photo from ${dateLabel}` : "Gallery photo")}
+        width={photo.width}
+        height={photo.height}
+        sizes={tile.sizes}
+        className={`${tile.imageClassName} transition duration-300 group-hover:brightness-110`}
+      />
+      {(photo.caption || dateLabel) && (
+        <span className={`block border-t border-line ${compact ? "px-3 py-2" : "px-4 py-3"}`}>
+          {photo.caption ? <span className="block text-sm leading-6 text-ink">{photo.caption}</span> : null}
+          {dateLabel ? (
+            <span className="mt-1 block font-mono text-[11px] tracking-[0.12em] text-meta uppercase">{dateLabel}</span>
+          ) : null}
+        </span>
+      )}
+    </button>
+  );
+}
+
+export function PhotoGallery({ photos, layout }: PhotoGalleryProps) {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
@@ -30,6 +77,11 @@ export function PhotoGallery({ photos }: PhotoGalleryProps) {
     },
     [photos.length],
   );
+
+  const openPhoto = useCallback((index: number, trigger: HTMLButtonElement) => {
+    lastTriggerRef.current = trigger;
+    setActiveIndex(index);
+  }, []);
 
   useEffect(() => {
     if (activeIndex === null) return;
@@ -81,44 +133,44 @@ export function PhotoGallery({ photos }: PhotoGalleryProps) {
     );
   }
 
+  const magazine = layout === "magazine" ? planMagazineLayout(photos) : null;
+  const tiles = layout === "mosaic" ? planMosaicTiles(photos) : planEditorialTiles(photos);
+
   return (
     <>
-      <ul className="columns-1 gap-4 sm:columns-2 lg:columns-3">
-        {photos.map((photo, index) => {
-          const dateLabel = formatGalleryDate(photo.date);
-          return (
-            <li key={photo.id} className="mb-4 break-inside-avoid">
-              <button
-                type="button"
-                onClick={(event) => {
-                  lastTriggerRef.current = event.currentTarget;
-                  setActiveIndex(index);
-                }}
-                className="group block w-full overflow-hidden rounded-3xl border border-line bg-panel text-left transition-colors duration-200 hover:border-low"
-              >
-                <Image
-                  src={photo.src}
-                  alt={photo.caption || (dateLabel ? `Photo from ${dateLabel}` : "Gallery photo")}
-                  width={photo.width}
-                  height={photo.height}
-                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                  className="h-auto w-full transition duration-300 group-hover:brightness-110"
-                />
-                {(photo.caption || dateLabel) && (
-                  <span className="block border-t border-line px-4 py-3">
-                    {photo.caption ? <span className="block text-sm leading-6 text-ink">{photo.caption}</span> : null}
-                    {dateLabel ? (
-                      <span className="mt-1 block font-mono text-[11px] tracking-[0.12em] text-meta uppercase">
-                        {dateLabel}
-                      </span>
-                    ) : null}
-                  </span>
-                )}
-              </button>
+      {magazine ? (
+        <div>
+          {magazine.lead ? (
+            <div className="mb-6 md:mb-8">
+              <GalleryTile tile={magazine.lead} onOpen={openPhoto} />
+            </div>
+          ) : null}
+          <div className="grid grid-cols-1 items-start gap-6 md:grid-cols-12 md:gap-8">
+            <ul className="flex flex-col gap-6 md:col-span-7">
+              {magazine.left.map((tile) => (
+                <li key={tile.photo.id}>
+                  <GalleryTile tile={tile} onOpen={openPhoto} />
+                </li>
+              ))}
+            </ul>
+            <ul className="flex flex-col gap-6 md:col-span-5 md:pt-12">
+              {magazine.right.map((tile) => (
+                <li key={tile.photo.id} className={tile.compact ? "flex justify-end" : undefined}>
+                  <GalleryTile tile={tile} onOpen={openPhoto} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      ) : (
+        <ul className={galleryGridClass(layout)}>
+          {tiles.map((tile) => (
+            <li key={tile.photo.id} className={tile.className}>
+              <GalleryTile tile={tile} onOpen={openPhoto} />
             </li>
-          );
-        })}
-      </ul>
+          ))}
+        </ul>
+      )}
 
       {active && activeIndex !== null ? (
         <div

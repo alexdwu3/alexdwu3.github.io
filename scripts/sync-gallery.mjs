@@ -276,8 +276,11 @@ async function processPhoto(photo) {
     try {
       const downloaded = await downloadBuffer(source.url);
       const raster = await decodeToRaster(downloaded, source.type);
-      const output = await sharp(raster, { failOn: "none" })
-        .rotate()
+      const oriented = await sharp(raster, { failOn: "none" }).rotate().toBuffer();
+      const sourceMeta = await sharp(oriented).metadata();
+      if (!sourceMeta.width || !sourceMeta.height) throw new Error("source image is missing dimensions");
+
+      const output = await sharp(oriented)
         .resize({
           width: MAX_EDGE,
           height: MAX_EDGE,
@@ -298,6 +301,8 @@ async function processPhoto(photo) {
         src: `/gallery/${photo.id}.webp`,
         width: meta.width,
         height: meta.height,
+        sourceWidth: sourceMeta.width,
+        sourceHeight: sourceMeta.height,
         aspectRatio: Number((meta.width / meta.height).toFixed(4)),
         date: photo.date,
         caption: photo.caption,
@@ -347,11 +352,13 @@ async function writeGallery(processed) {
       }
     }
 
-    const manifest = processed.map(({ id, src, width, height, aspectRatio, date, caption }) => ({
+    const manifest = processed.map(({ id, src, width, height, sourceWidth, sourceHeight, aspectRatio, date, caption }) => ({
       id,
       src,
       width,
       height,
+      sourceWidth,
+      sourceHeight,
       aspectRatio,
       date,
       caption,
