@@ -30,7 +30,7 @@ export function HomeV2() {
         </div>
       </section>
 
-      <section id="agentic" className="scroll-mt-32 border-t border-line sm:scroll-mt-24">
+      <section id="agentic" className="scroll-mt-24 border-t border-line">
         <ScrollReveal>
           <div className="mx-auto w-full max-w-6xl px-5 py-12 sm:px-8 md:py-16">
             <h2 className="max-w-3xl text-3xl tracking-tight text-ink md:text-4xl">How I run things agentically.</h2>
@@ -42,7 +42,7 @@ export function HomeV2() {
       <WorkSection />
       <TrainingSection />
       <ExperienceSection />
-      <AboutSection showDjPhoto={false} />
+      <AboutSection />
     </>
   );
 }

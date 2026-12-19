@@ -1,46 +1,38 @@
 import Link from "next/link";
-import { DjPhoto } from "@/components/DjPhoto";
+import { CaseStudyCards } from "@/components/CaseStudyCards";
 import { PipelineStepper } from "@/components/PipelineStepper";
 import { WorkoutPreview } from "@/components/workouts/WorkoutPreview";
 import { education, experience, skillGroups } from "@/content/resume";
 
-export function AgenticIntro() {
+export function WorkSection() {
   return (
-    <section className="border-t border-line">
-      <div className="mx-auto w-full max-w-6xl px-5 py-12 sm:px-8 md:py-16">
-        <h2 className="max-w-3xl text-3xl tracking-tight text-ink md:text-4xl">
-          How I&apos;ve been running things agentically.
-        </h2>
+    <section id="work" className="scroll-mt-24 border-t border-line">
+      <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
+        <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">01 — Work</p>
+        <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Selected work.</h2>
         <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
-          The DJ crate, and this year of training.
-        </p>
-      </div>
-    </section>
-  );
-}
-
-export function WorkSection({ tightTop = false }: { tightTop?: boolean }) {
-  return (
-    <section id="work" className="scroll-mt-32 border-t border-line sm:scroll-mt-24">
-      <div
-        className={`mx-auto w-full max-w-6xl px-5 sm:px-8 ${
-          tightTop ? "pt-5 pb-16 md:pt-6 md:pb-24" : "py-16 md:py-24"
-        }`}
-      >
-        <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">01 — Lab</p>
-        <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Building my DJ crate.</h2>
-        <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
-          I wanted to build a DJ library, but doing it by hand was taking forever. I wanted the crates full of songs I
-          actually love, so practicing and playing out stays fun. These are a few of those songs, on the way from
-          Spotify to a USB I can plug into the CDJs.
-        </p>
-        <p className="mt-4">
-          <Link href="/work/dj-crate" className="text-sm text-low underline decoration-line underline-offset-4">
-            How this changed the way I practice
-          </Link>
+          A redacted look at the AT&amp;T release-management portal, plus the personal labs I actually use.
         </p>
         <div className="mt-8">
-          <PipelineStepper />
+          <CaseStudyCards />
+        </div>
+
+        <div className="mt-16 border-t border-line pt-16">
+          <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Lab</p>
+          <h3 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Building my DJ crate.</h3>
+          <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
+            I wanted to build a DJ library, but doing it by hand was taking forever. I wanted the crates full of songs I
+            actually love, so practicing and playing out stays fun. These are a few of those songs, on the way from
+            Spotify to a USB I can plug into the CDJs.
+          </p>
+          <p className="mt-4">
+            <Link href="/work/dj-crate" className="text-sm text-low underline decoration-line underline-offset-4">
+              How this changed the way I practice
+            </Link>
+          </p>
+          <div className="mt-8">
+            <PipelineStepper />
+          </div>
         </div>
       </div>
     </section>
@@ -49,7 +41,7 @@ export function WorkSection({ tightTop = false }: { tightTop?: boolean }) {
 
 export function TrainingSection() {
   return (
-    <section id="training" className="scroll-mt-32 border-t border-line sm:scroll-mt-24">
+    <section id="training" className="scroll-mt-24 border-t border-line">
       <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
         <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">02 — 2026 training</p>
         <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Yearly workout breakdown.</h2>
@@ -67,7 +59,7 @@ export function TrainingSection() {
 
 export function ExperienceSection() {
   return (
-    <section id="experience" className="scroll-mt-32 border-t border-line sm:scroll-mt-24">
+    <section id="experience" className="scroll-mt-24 border-t border-line">
       <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
         <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">03 — Experience</p>
         <div className="mt-3 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
@@ -139,30 +131,25 @@ export function ExperienceSection() {
   );
 }
 
-export function AboutSection({ showDjPhoto }: { showDjPhoto: boolean }) {
+export function AboutSection() {
   return (
-    <section id="about" className="scroll-mt-32 border-t border-line sm:scroll-mt-24">
+    <section id="about" className="scroll-mt-24 border-t border-line">
       <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
         <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">04 — About</p>
-        <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Currently building, training, and playing.</h2>
-        {showDjPhoto ? (
-          <DjPhoto
-            className="mt-8 max-w-3xl"
-            caption="35mm · Jul 4, 2026"
-            sizes="(min-width: 768px) 768px, 100vw"
-          />
-        ) : null}
-        <div className="mt-8 max-w-2xl space-y-4 text-base leading-7 text-muted">
-          <p>
-            I am a senior software engineer at AT&T. I lead a team of 5 and design developer-facing products: a
-            release-management portal, self-service onboarding, and the first internal adoption of a new CI/CD platform.
-          </p>
-          <p>
-            This site is the part a resume bullet cannot show: the decisions, the interaction, and the tools I actually
-            use.
-          </p>
+        <div className="mt-3 grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-16">
+          <h2 className="max-w-xl text-3xl tracking-tight text-ink md:text-4xl">What&apos;s next.</h2>
+          <div className="max-w-2xl space-y-4 text-base leading-7 text-muted">
+            <p>
+              I am looking for UX-heavy product and design-engineering roles in NYC or remote. I want to own the
+              interface people actually use, from the first sketch through a shipped product.
+            </p>
+            <p>
+              I build by bridging sharp interface craft with AI-native tools and rapid shipping: tight visual systems,
+              clear interaction, and a short loop from idea to something real.
+            </p>
+          </div>
         </div>
-        <p className="mt-8 max-w-2xl rounded-2xl border border-line bg-panel px-4 py-4 font-mono text-sm leading-6 text-ink">
+        <p className="mt-10 max-w-2xl rounded-2xl border border-line bg-panel px-4 py-4 font-mono text-sm leading-6 text-ink">
           <span className="text-meta">NOW </span>
           DJing open decks · endurance training · AI-native tools
         </p>

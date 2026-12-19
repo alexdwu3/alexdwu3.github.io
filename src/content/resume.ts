@@ -7,6 +7,7 @@ export const experience = [
         title: "Senior Software Engineer",
         dates: "Jan 2024 – Present",
         bullets: [
+          "Leading a team of 5 on the design and development of a release-management portal—the central hub for software governance (SLSA, JFrog, etc.).",
           "Lead a team of 5 engineers: running 1:1s, giving performance feedback, and setting priorities.",
           "Designed and launched a release-management portal that streamlined production deployments and enforced software policies, keeping a consistent approach across the enterprise.",
           "Turned build, security scanning, and artifact publishing into templated self-service onboarding through GitHub Actions and Backstage, bringing 50% of AT&T apps onto one standardized developer experience.",
@@ -52,11 +53,6 @@ export const education = [
     detail: "BS in Computer Sciences, Letters & Sciences Honors Program",
     dates: "Dec 2022",
   },
-  {
-    school: "Udacity / Accenture",
-    detail: "Full Stack Web Developer Nanodegree",
-    dates: "Feb 2025",
-  },
 ] as const;
 
 export const skillGroups = [
@@ -64,8 +60,17 @@ export const skillGroups = [
   { label: "Frontend and design", items: ["React", "Angular", "Figma", "Adobe Creative Cloud"] },
   { label: "Backend and data", items: ["Spring", "PostgreSQL", "MySQL", "Snowflake"] },
   { label: "Platform and cloud", items: ["GitHub Actions", "Backstage", "Kubernetes", "GitOps", "Azure"] },
-  { label: "Training", items: ["AT&T AI Champions", "MTDISC Manager Tools"] },
 ] as const;
+
+export const portalCaseStudy = {
+  eyebrow: "AT&T — Case study",
+  title: "Release-management portal",
+  problem:
+    "Enterprise software governance and release compliance were hard to read and slow to act on when the work lived in fragmented spreadsheets and tickets.",
+  decisions:
+    "A unified portal architecture, clear workflow states, opinionated guardrails for SLSA, JFrog, and governance checks, and high-craft frontend execution.",
+  outcome: "Improved developer experience and centralized governance across release workflows.",
+} as const;
 
 export const caseStudies = [
   {
