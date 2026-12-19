@@ -161,7 +161,7 @@ export function SiteHeader() {
   }, [pathname]);
 
   return (
-    <header id="site-header" className="sticky top-0 z-40 border-b border-line/80 bg-canvas/85 backdrop-blur-md">
+    <header id="site-header" className="sticky top-0 z-40 bg-canvas/85 backdrop-blur-md">
       <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center gap-x-4 gap-y-3 px-5 py-3 sm:flex-nowrap sm:px-8">
         <Link href="/" className="group mr-auto inline-flex items-center gap-2.5 rounded-sm sm:mr-0">
           <Image
