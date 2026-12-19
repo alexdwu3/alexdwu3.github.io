@@ -24,7 +24,8 @@ npm run sync:gallery
 
 | Path | Page |
 | --- | --- |
-| `/` | Home: hero, case studies, crate stepper, 2026 training preview, experience, about. `?v=1` / `?v=2` switches homepage layouts. |
+| `/` | Home: V2 hero, case studies, crate stepper, 2026 training preview, experience, about. |
+| `/work` | Case studies, including a redacted AT&T release-management portal card |
 | `/work/dj-crate` | DJ Crate Pipeline |
 | `/work/applied-ai-dashboards` | Applied AI workflows and the live workout breakdown |
 | `/workouts` | Full 2026 workout breakdown |
