@@ -9,42 +9,12 @@ import { site } from "@/lib/site";
 export default function Home() {
   return (
     <>
-      <section className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-16 sm:px-8 md:py-24 lg:grid-cols-[minmax(0,1.2fr)_minmax(260px,0.8fr)] lg:items-end">
+      <section className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-16 sm:px-8 md:py-24 lg:grid-cols-[minmax(0,1.2fr)_minmax(260px,0.8fr)] lg:items-center">
         <div>
           <h1 className="max-w-3xl text-4xl font-medium tracking-tight text-ink sm:text-5xl md:text-6xl md:leading-[1.05]">
             {site.headline}
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">{site.support}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href={`mailto:${site.email}`}
-              className="inline-flex min-h-11 items-center rounded-full bg-ink px-5 text-sm text-canvas transition-colors duration-200 hover:bg-white"
-            >
-              Email
-            </a>
-            <a
-              href="/resume.pdf"
-              className="inline-flex min-h-11 items-center rounded-full border border-line px-5 text-sm text-ink transition-colors duration-200 hover:border-low hover:bg-panel"
-            >
-              Resume
-            </a>
-            <a
-              href={site.github}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex min-h-11 items-center rounded-full border border-line px-5 text-sm text-ink transition-colors duration-200 hover:border-low hover:bg-panel"
-            >
-              GitHub
-            </a>
-            <a
-              href={site.linkedin}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex min-h-11 items-center rounded-full border border-line px-5 text-sm text-ink transition-colors duration-200 hover:border-low hover:bg-panel"
-            >
-              LinkedIn
-            </a>
-          </div>
         </div>
         <TopTrack />
       </section>
