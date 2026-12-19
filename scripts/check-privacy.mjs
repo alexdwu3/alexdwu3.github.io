@@ -49,8 +49,15 @@ if (topTrack.bars?.length !== 360 || topTrack.bands?.length !== 360) {
     `top-track.json should contain 360 waveform bars and 360 frequency bands, found ${topTrack.bars?.length ?? 0} bars and ${topTrack.bands?.length ?? 0} bands`,
   );
 }
-if (/previewUrl|previewFile|artworkUrl|\/tmp\//.test(topTrackText)) {
+if (/previewFile|artworkUrl|\/tmp\//.test(topTrackText)) {
   failures.push("top-track.json includes a preview path, signed url, or artwork url");
+}
+if ("previewUrl" in topTrack && topTrack.previewUrl !== null) {
+  if (typeof topTrack.previewUrl !== "string" || !/^https:\/\//.test(topTrack.previewUrl)) {
+    failures.push("top-track.json previewUrl must be null or an https URL");
+  } else if (/[?&](hdnea|Signature|X-Amz-Signature|token)=/i.test(topTrack.previewUrl)) {
+    failures.push("top-track.json previewUrl looks signed or temporary");
+  }
 }
 if (
   topTrack.track?.title !== "Highway Patrol" ||
