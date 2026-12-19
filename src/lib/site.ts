@@ -9,7 +9,8 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/alexdwu3/",
   auxjack: "https://github.com/alexdwu3/auxjack-the-ripper",
   headline: "Product engineer building polished products and AI\u2011native tools.",
-  support: "Senior Software Engineer at AT&T. I lead a team of 5 engineers.",
+  support:
+    "I am a Senior Software Engineer at AT&T. I lead a team of 5 on the design and development of a release-management portal—the central hub for software governance (SLSA, JFrog, etc.).",
   description:
     "I am a product engineer and a Senior Software Engineer at AT&T. This site is the work I actually use: a DJ crate pipeline, applied AI workflows, and a 2026 training dashboard.",
 } as const;

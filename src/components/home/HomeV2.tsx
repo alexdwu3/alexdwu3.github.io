@@ -13,6 +13,7 @@ export function HomeV2() {
           caption="35mm · Jul 4, 2026"
           sizes="(min-width: 1024px) 640px, 100vw"
           priority
+          fillHeight
         />
         <div className="flex min-w-0 flex-col justify-between gap-8 lg:min-h-full lg:gap-10">
           <div className="min-w-0">
@@ -22,9 +23,7 @@ export function HomeV2() {
             <p className="mt-4 max-w-md text-lg leading-7 text-ink sm:mt-5 sm:text-xl sm:leading-8">
               Product engineer crafting crisp interfaces and AI-native tools.
             </p>
-            <p className="mt-3 max-w-md text-base leading-7 text-muted">
-              Senior Software Engineer at AT&amp;T, leading a team of 5.
-            </p>
+            <p className="mt-3 max-w-md text-base leading-7 text-muted">{site.support}</p>
             <p className="mt-5">
               <AgenticHeroLink />
             </p>
