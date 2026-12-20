@@ -8,11 +8,7 @@ export function WorkSection() {
   return (
     <section id="work" className="scroll-mt-28 border-t border-line md:scroll-mt-24">
       <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
-        <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">01 — Work</p>
-        <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Selected work.</h2>
-        <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
-          A redacted look at the AT&amp;T release-management portal, plus the personal labs I actually use.
-        </p>
+        <h2 className="max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Selected work.</h2>
         <div className="mt-8">
           <CaseStudyCards />
         </div>
