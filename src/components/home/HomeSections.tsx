@@ -24,8 +24,8 @@ export function WorkSection() {
             library. Here&apos;s how I solved my problem.
           </p>
           <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
-            I filter Spotify likes by listening history and DJ-fit, then dedupe and quality-check those tracks against
-            Rekordbox. From there I sort, organize, and maintain the playlists and the library over time.
+            I filter Spotify likes by listening history and DJ&#8209;fit, then dedupe and quality-check those tracks
+            against Rekordbox. From there I sort, organize, and maintain the playlists and the library over time.
           </p>
           <p className="mt-4">
             <Link href="/work/dj-crate" className="text-sm text-low underline decoration-line underline-offset-4">
