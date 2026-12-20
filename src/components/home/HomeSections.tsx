@@ -1,21 +1,14 @@
 import Link from "next/link";
 import { AttCaseStudyCard } from "@/components/CaseStudyCards";
 import { PipelineStepper } from "@/components/PipelineStepper";
-import { TypewriterHeading } from "@/components/home/TypewriterHeading";
 import { WorkoutPreview } from "@/components/workouts/WorkoutPreview";
 import { education, experience, skillGroups } from "@/content/resume";
 
 export function WorkSection() {
   return (
-    <section id="work" className="scroll-mt-28 border-t border-line md:scroll-mt-24">
-      <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
-        <TypewriterHeading
-          text="Projects I want to highlight"
-          className="max-w-2xl text-3xl tracking-tight text-ink md:text-4xl"
-        />
-        <div className="mt-8">
-          <AttCaseStudyCard />
-        </div>
+    <section>
+      <div className="mx-auto w-full max-w-6xl px-5 pt-2 pb-16 sm:px-8 md:pt-2 md:pb-24">
+        <AttCaseStudyCard />
 
         <div id="dj-library" className="mt-16 scroll-mt-28 border-t border-line pt-16 md:scroll-mt-24">
           <h3 className="max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Building my DJ crate.</h3>
