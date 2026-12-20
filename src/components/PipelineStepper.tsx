@@ -5,38 +5,38 @@ import { useState } from "react";
 const steps = [
   {
     short: "Loved",
-    title: "Songs I actually love",
-    body: "It starts with a song I already like, buried in a Spotify library that got too big to build a crate from by hand.",
+    title: "About 8,000 Spotify likes",
+    body: "Liked tracks plus play history.",
   },
   {
     short: "Replay",
-    title: "The ones I come back to",
-    body: "If I keep replaying it, it earns a place. If it hasn't stuck, it waits. That's how the crate stays full of songs I want to play.",
+    title: "3 plays of 30 seconds",
+    body: "Most-played first. Under 3 waits.",
   },
   {
     short: "List",
-    title: "A short list, not the whole pile",
-    body: "Doing this by hand was taking forever. A short list is just what I want next. A song I already have stays put.",
+    title: "Acquire list, no dupes",
+    body: "Already owned stays out.",
   },
   {
     short: "Buy",
-    title: "I pick them up myself",
-    body: "A few at a time, when I feel like it. Nothing in this flow buys music for me.",
+    title: "Bought in sessions",
+    body: "Manual purchase only.",
   },
   {
     short: "Sound",
-    title: "It has to be fun to play",
-    body: "A thin file isn't fun on a system, so it doesn't come with me. A clean one does.",
+    title: "250 kbps floor",
+    body: "Under 250 kbps stays out.",
   },
   {
     short: "Cue",
-    title: "Ready before I practice",
-    body: "I cue it so a session is playing, not another hour of prep.",
+    title: "Cued in Rekordbox",
+    body: "Analyzed and ready to practice.",
   },
   {
     short: "Crate",
-    title: "A crate I can plug in",
-    body: "It lands on a USB. I plug it into the CDJs and play.",
+    title: "USB for the CDJs",
+    body: "Export the crate and play.",
   },
 ];
 

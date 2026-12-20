@@ -43,6 +43,54 @@ main .grid > * {
   outline-offset: 3px;
 }
 
+.typewriter-heading {
+  display: grid;
+}
+
+.typewriter-phantom,
+.typewriter-live {
+  grid-area: 1 / 1;
+}
+
+.typewriter-phantom {
+  visibility: hidden;
+}
+
+.typewriter-caret {
+  display: inline-block;
+  width: 0;
+  height: 0.82em;
+  overflow: visible;
+  vertical-align: -0.06em;
+  animation: typewriter-caret-blink 0.9s steps(1, end) infinite;
+}
+
+.typewriter-caret::before {
+  content: "";
+  display: block;
+  width: 0.08em;
+  height: 0.82em;
+  margin-left: 0.08em;
+  background: currentColor;
+}
+
+.typewriter-caret-done {
+  animation: none;
+  opacity: 0;
+  transition: opacity 220ms ease-out;
+}
+
+@keyframes typewriter-caret-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
 .scroll-reveal {
   opacity: 0;
   transform: translateY(12px);
@@ -70,5 +118,12 @@ main .grid > * {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+
+  .typewriter-caret,
+  .typewriter-caret-done {
+    animation: none;
+    transition: none;
+    opacity: 0;
   }
 }

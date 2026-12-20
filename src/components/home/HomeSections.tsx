@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CaseStudyCards } from "@/components/CaseStudyCards";
 import { PipelineStepper } from "@/components/PipelineStepper";
+import { TypewriterHeading } from "@/components/home/TypewriterHeading";
 import { WorkoutPreview } from "@/components/workouts/WorkoutPreview";
 import { education, experience, skillGroups } from "@/content/resume";
 
@@ -8,11 +9,10 @@ export function WorkSection() {
   return (
     <section id="work" className="scroll-mt-28 border-t border-line md:scroll-mt-24">
       <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
-        <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">01 — Work</p>
-        <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Selected work.</h2>
-        <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
-          A redacted look at the AT&amp;T release-management portal, plus the personal labs I actually use.
-        </p>
+        <TypewriterHeading
+          text="Projects I want to highlight"
+          className="max-w-2xl text-3xl tracking-tight text-ink md:text-4xl"
+        />
         <div className="mt-8">
           <CaseStudyCards />
         </div>
@@ -20,12 +20,8 @@ export function WorkSection() {
         <div id="dj-library" className="mt-16 scroll-mt-28 border-t border-line pt-16 md:scroll-mt-24">
           <h3 className="max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Building my DJ crate.</h3>
           <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
-            I learned to DJ this year, but I found that the most tedious part was building, organizing, and maintaining a
-            library. Here&apos;s how I solved my problem.
-          </p>
-          <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
-            I filter Spotify likes by listening history and DJ&#8209;fit, then dedupe and quality-check those tracks
-            against Rekordbox. From there I sort, organize, and maintain the playlists and the library over time.
+            I learned to DJ this year, and the most tedious part was building, organizing, and maintaining a library.
+            Here&apos;s the pipeline I built to automate it.
           </p>
           <p className="mt-4">
             <Link href="/work/dj-crate" className="text-sm text-low underline decoration-line underline-offset-4">
