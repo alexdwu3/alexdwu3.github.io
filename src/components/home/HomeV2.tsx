@@ -2,6 +2,7 @@ import { DjPhoto } from "@/components/DjPhoto";
 import { TopTrack } from "@/components/TopTrack";
 import { AboutSection, ExperienceSection, TrainingSection, WorkSection } from "@/components/home/HomeSections";
 import { ScrollReveal } from "@/components/home/ScrollReveal";
+import { TypewriterHeading } from "@/components/home/TypewriterHeading";
 import { site } from "@/lib/site";
 
 export function HomeV2() {
@@ -30,15 +31,17 @@ export function HomeV2() {
         </div>
       </section>
 
-      <section id="agentic" className="scroll-mt-24">
+      <section id="work" className="scroll-mt-28 md:scroll-mt-24">
         <ScrollReveal>
-          <div className="mx-auto w-full max-w-6xl px-5 py-12 sm:px-8 md:py-16">
-            <h2 className="max-w-3xl text-3xl tracking-tight text-ink md:text-4xl">How I run things agentically.</h2>
-            <nav aria-label="Selected work" className="mt-6">
-              <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Selected work</p>
-              <p className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-2 text-sm">
+          <div className="mx-auto w-full max-w-6xl px-5 pt-12 pb-6 sm:px-8 md:pt-16 md:pb-8">
+            <TypewriterHeading
+              text="Projects I want to highlight"
+              className="max-w-2xl text-3xl tracking-tight text-ink md:text-4xl"
+            />
+            <nav aria-label="Projects" className="mt-6">
+              <p className="flex flex-wrap items-baseline gap-x-3 gap-y-2 text-sm">
                 <a href="#att" className="text-low underline decoration-line underline-offset-4">
-                  AT&amp;T
+                  Current work project
                 </a>
                 <span aria-hidden="true" className="text-meta">
                   /

@@ -63,7 +63,7 @@ export const skillGroups = [
 ] as const;
 
 export const portalCaseStudy = {
-  eyebrow: "AT&T — Case study",
+  eyebrow: "Current work project",
   title: "Release-management portal",
   problem:
     "Enterprise software governance and release compliance were hard to read and slow to act on when the work lived in fragmented spreadsheets and tickets.",
