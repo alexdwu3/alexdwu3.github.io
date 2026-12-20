@@ -6,7 +6,7 @@ import { education, experience, skillGroups } from "@/content/resume";
 
 export function WorkSection() {
   return (
-    <section id="work" className="scroll-mt-24 border-t border-line">
+    <section id="work" className="scroll-mt-28 border-t border-line md:scroll-mt-24">
       <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
         <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">01 — Work</p>
         <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Selected work.</h2>
@@ -17,7 +17,7 @@ export function WorkSection() {
           <CaseStudyCards />
         </div>
 
-        <div className="mt-16 border-t border-line pt-16">
+        <div id="dj-library" className="mt-16 scroll-mt-28 border-t border-line pt-16 md:scroll-mt-24">
           <h3 className="max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Building my DJ crate.</h3>
           <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
             I learned to DJ this year, but I found that the most tedious part was building, organizing, and maintaining a
@@ -43,7 +43,7 @@ export function WorkSection() {
 
 export function TrainingSection() {
   return (
-    <section id="training" className="scroll-mt-24 border-t border-line">
+    <section id="training" className="scroll-mt-28 border-t border-line md:scroll-mt-24">
       <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
         <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">02 — 2026 training</p>
         <h2 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Yearly workout breakdown.</h2>

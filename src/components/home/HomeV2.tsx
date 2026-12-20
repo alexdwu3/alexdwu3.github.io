@@ -34,6 +34,26 @@ export function HomeV2() {
         <ScrollReveal>
           <div className="mx-auto w-full max-w-6xl px-5 py-12 sm:px-8 md:py-16">
             <h2 className="max-w-3xl text-3xl tracking-tight text-ink md:text-4xl">How I run things agentically.</h2>
+            <nav aria-label="Selected work" className="mt-6">
+              <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Selected work</p>
+              <p className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-2 text-sm">
+                <a href="#att" className="text-low underline decoration-line underline-offset-4">
+                  AT&amp;T
+                </a>
+                <span aria-hidden="true" className="text-meta">
+                  /
+                </span>
+                <a href="#dj-library" className="text-low underline decoration-line underline-offset-4">
+                  DJ Library
+                </a>
+                <span aria-hidden="true" className="text-meta">
+                  /
+                </span>
+                <a href="#training" className="text-low underline decoration-line underline-offset-4">
+                  Training
+                </a>
+              </p>
+            </nav>
           </div>
         </ScrollReveal>
       </section>
