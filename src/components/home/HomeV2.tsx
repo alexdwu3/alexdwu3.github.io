@@ -34,7 +34,6 @@ export function HomeV2() {
         <ScrollReveal>
           <div className="mx-auto w-full max-w-6xl px-5 py-12 sm:px-8 md:py-16">
             <h2 className="max-w-3xl text-3xl tracking-tight text-ink md:text-4xl">How I run things agentically.</h2>
-            <p className="mt-4 max-w-2xl text-base leading-7 text-muted">The DJ crate, and this year of training.</p>
           </div>
         </ScrollReveal>
       </section>

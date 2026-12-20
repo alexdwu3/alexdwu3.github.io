@@ -18,12 +18,14 @@ export function WorkSection() {
         </div>
 
         <div className="mt-16 border-t border-line pt-16">
-          <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Lab</p>
-          <h3 className="mt-3 max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Building my DJ crate.</h3>
+          <h3 className="max-w-2xl text-3xl tracking-tight text-ink md:text-4xl">Building my DJ crate.</h3>
           <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
-            I wanted to build a DJ library, but doing it by hand was taking forever. I wanted the crates full of songs I
-            actually love, so practicing and playing out stays fun. These are a few of those songs, on the way from
-            Spotify to a USB I can plug into the CDJs.
+            I learned to DJ this year, but I found that the most tedious part was building, organizing, and maintaining a
+            library. Here&apos;s how I solved my problem.
+          </p>
+          <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
+            I filter Spotify likes by listening history and DJ-fit, then dedupe and quality-check those tracks against
+            Rekordbox. From there I sort, organize, and maintain the playlists and the library over time.
           </p>
           <p className="mt-4">
             <Link href="/work/dj-crate" className="text-sm text-low underline decoration-line underline-offset-4">
