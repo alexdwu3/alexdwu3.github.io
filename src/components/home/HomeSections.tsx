@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CaseStudyCards } from "@/components/CaseStudyCards";
+import { AttCaseStudyCard } from "@/components/CaseStudyCards";
 import { PipelineStepper } from "@/components/PipelineStepper";
 import { TypewriterHeading } from "@/components/home/TypewriterHeading";
 import { WorkoutPreview } from "@/components/workouts/WorkoutPreview";
@@ -14,7 +14,7 @@ export function WorkSection() {
           className="max-w-2xl text-3xl tracking-tight text-ink md:text-4xl"
         />
         <div className="mt-8">
-          <CaseStudyCards />
+          <AttCaseStudyCard />
         </div>
 
         <div id="dj-library" className="mt-16 scroll-mt-28 border-t border-line pt-16 md:scroll-mt-24">
