@@ -4,7 +4,7 @@ import { caseStudies, portalCaseStudy } from "@/content/resume";
 export function CaseStudyCards() {
   return (
     <div className="flex flex-col gap-4">
-      <article className="rounded-3xl border border-line bg-panel p-6 md:p-8">
+      <article id="att" className="scroll-mt-28 rounded-3xl border border-line bg-panel p-6 md:scroll-mt-24 md:p-8">
         <p className="font-mono text-[11px] tracking-[0.14em] text-meta uppercase">{portalCaseStudy.eyebrow}</p>
         <h3 className="mt-3 max-w-3xl text-2xl tracking-tight text-ink md:text-3xl">{portalCaseStudy.title}</h3>
         <div className="mt-6 grid gap-6 md:grid-cols-3">
