@@ -7,7 +7,7 @@ import { lifts } from "@/lib/lift-data";
 export const metadata: Metadata = {
   title: "2026 workouts",
   description:
-    "My 2026 training log from January 1 to December 9: calendar, hours, run miles, heart-rate zones, and lifting progress.",
+    "My 2026 training log from January 1 to December 26: calendar, hours, run miles, heart-rate zones, and lifting progress.",
   alternates: { canonical: "/workouts" },
 };
 
@@ -22,7 +22,7 @@ export default function WorkoutsPage() {
       <p className="font-mono text-[11px] tracking-[0.16em] text-meta uppercase">Training · 2026</p>
       <h1 className="mt-4 max-w-3xl text-4xl tracking-tight text-ink md:text-5xl">2026 workout breakdown</h1>
       <p className="mt-5 max-w-2xl text-lg leading-8 text-muted">
-        Every logged session from January 1 through December 9. Garmin cardio, one hills run, and 59 Hevy strength
+        Every logged session from January 1 through December 26. Garmin cardio, one hills run, and 60 Hevy strength
         sessions. Built as a dark, filterable view of that log.
       </p>
       <p className="mt-4 mb-6 max-w-2xl text-base leading-7 text-muted">

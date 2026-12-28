@@ -2,7 +2,7 @@ import { yearStats } from "@/lib/activity-data";
 
 const items = [
   { value: String(yearStats.sessions), label: "Sessions", detail: `${yearStats.activeDays} active days` },
-  { value: yearStats.totalHoursLabel, label: "Hours", detail: "Jan 1 – Dec 9" },
+  { value: yearStats.totalHoursLabel, label: "Hours", detail: "Jan 1 – Dec 26" },
   { value: yearStats.runMilesLabel, label: "Run miles", detail: `${yearStats.runCount} runs` },
   {
     value: yearStats.bikeMilesLabel,

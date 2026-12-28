@@ -30,10 +30,10 @@ for (const file of walk(path.join(root, "src"))) {
 
 const activities = JSON.parse(fs.readFileSync(path.join(root, "src/data/activities.json"), "utf8"));
 const lifts = JSON.parse(fs.readFileSync(path.join(root, "src/data/lifts.json"), "utf8"));
-if (activities.length !== 272) failures.push(`expected 272 activities, found ${activities.length}`);
-if (lifts.length !== 59) failures.push(`expected 59 lifts, found ${lifts.length}`);
+if (activities.length !== 288) failures.push(`expected 288 activities, found ${activities.length}`);
+if (lifts.length !== 60) failures.push(`expected 60 lifts, found ${lifts.length}`);
 const sets = lifts.reduce((sum, session) => sum + session.exercises.reduce((inner, exercise) => inner + exercise.sets.length, 0), 0);
-if (sets !== 880) failures.push(`expected 880 sets, found ${sets}`);
+if (sets !== 890) failures.push(`expected 890 sets, found ${sets}`);
 const september = activities
   .filter((activity) => activity.cat === "run" && activity.date.startsWith("2026-09"))
   .reduce((sum, activity) => sum + (activity.dist ?? 0), 0);

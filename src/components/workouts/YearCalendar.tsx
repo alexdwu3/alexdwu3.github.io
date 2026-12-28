@@ -84,7 +84,7 @@ export function YearCalendar() {
         </li>
         <li className="inline-flex items-center gap-2 text-sm text-muted">
           <span className="h-3 w-3 rounded-sm border border-dashed border-meta" />
-          After Dec 9
+          After Dec 26
         </li>
       </ul>
       <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">

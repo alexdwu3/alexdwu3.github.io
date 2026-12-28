@@ -7,7 +7,7 @@ export function WorkoutPreview() {
   return (
     <div className="flex flex-col gap-8">
       <p className="max-w-3xl text-base leading-7 text-muted">
-        {yearStats.sessions} sessions and {yearStats.totalHoursLabel.replace(" h", " hours")} from Jan 1 to Dec 9, 2026,
+        {yearStats.sessions} sessions and {yearStats.totalHoursLabel.replace(" h", " hours")} from Jan 1 to Dec 26, 2026,
         including {yearStats.runMilesLabel} of running and {yearStats.liftSessions} strength workouts. The full table,
         zones, and lift charts are on the workouts page.
       </p>

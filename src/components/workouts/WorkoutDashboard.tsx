@@ -42,7 +42,7 @@ export function WorkoutDashboard({ links = {} }: { links?: Record<string, string
         id="glance"
         eyebrow="01"
         title="Year at a glance"
-        caption={`${yearStats.sessions} workouts across ${yearStats.activeDays} days, Jan 1 – Dec 9, 2026: ${yearStats.cardioSessions} cardio sessions and ${yearStats.liftSessions} strength sessions. Cardio is from a Garmin export, plus one hills run that exists only in the training log. Strength is 59 Hevy sessions.`}
+        caption={`${yearStats.sessions} workouts across ${yearStats.activeDays} days, Jan 1 – Dec 26, 2026: ${yearStats.cardioSessions} cardio sessions and ${yearStats.liftSessions} strength sessions. Cardio is from a Garmin export, plus one hills run that exists only in the training log. Strength is 60 Hevy sessions.`}
       >
         <Metrics />
         <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
@@ -99,7 +99,7 @@ export function WorkoutDashboard({ links = {} }: { links?: Record<string, string
         id="weekly"
         eyebrow="03"
         title="Weekly hours by type"
-        caption={`Weeks start Monday, from the week of Jan 1 through the week of Dec 7. ${yearStats.emptyWeeks.length} ${
+        caption={`Weeks start Monday, from the week of Jan 1 through the week of Dec 21. ${yearStats.emptyWeeks.length} ${
           yearStats.emptyWeeks.length === 1 ? "week has" : "weeks have"
         } no recorded workout${
           emptyWeekCopy ? `: the week${yearStats.emptyWeeks.length === 1 ? "" : "s"} of ${emptyWeekCopy}` : ""
@@ -113,7 +113,7 @@ export function WorkoutDashboard({ links = {} }: { links?: Record<string, string
         <p className="mt-4 max-w-3xl text-sm leading-7 text-muted">
           {yearStats.peakRunMonth.label} is the biggest running month at {yearStats.peakRunMonth.milesLabel} mi. May is{" "}
           {monthlyRuns[4].milesLabel} because none of its {yearStats.mayWorkouts} workouts was a run. December covers Dec
-          1–9 only. February includes the hills run.
+          1–26 only. February includes the hills run.
         </p>
         <div className="mt-4 overflow-x-auto rounded-2xl border border-line">
           <table className="w-full min-w-[480px] text-left text-sm">

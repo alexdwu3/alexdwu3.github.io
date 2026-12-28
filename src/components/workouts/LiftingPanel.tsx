@@ -33,11 +33,6 @@ const FLAGS = [
     what: "Workout named 99999999",
     why: "The logged name looks mistyped.",
   },
-  {
-    date: "Dec 1–9",
-    what: "No lifts",
-    why: "No strength session is logged in December through Dec 9.",
-  },
 ];
 
 const SERIES_COLORS = ["#5b93ff", "#f0b429", "#3dce8a", "#ff5d3a", "#3dcec0", "#c084fc"];
@@ -216,7 +211,7 @@ export function LiftingPanel({ links = {} }: { links?: Record<string, string> })
     <div className="flex flex-col gap-10">
       <p className="max-w-3xl text-base leading-7 text-muted">
         {setCounts.sessions} Hevy workouts logged from {first ? formatFullDate(first.date) : "the start of the year"} to{" "}
-        {last ? formatFullDate(last.date) : "Dec 9"}: {setCounts.exercises} exercises and {setCounts.sets} sets (
+        {last ? formatFullDate(last.date) : "Dec 26"}: {setCounts.exercises} exercises and {setCounts.sets} sets (
         {setCounts.normal} normal, {setCounts.warmup} warm-up, {setCounts.failure} failure, {setCounts.drop} drop). A top
         set is the heaviest normal or failure set in that session. Warm-up and drop sets are left out.
       </p>
@@ -228,7 +223,7 @@ export function LiftingPanel({ links = {} }: { links?: Record<string, string> })
           {
             label: "December lifts",
             value: String(decemberLifts),
-            detail: decemberLifts === 0 ? "None logged, Dec 1–9" : "Dec 1–9",
+            detail: decemberLifts === 0 ? "None logged, Dec 1–26" : "Dec 1–26",
           },
         ].map((item) => (
           <div key={item.label} className="rounded-2xl border border-line bg-canvas px-4 py-4">
@@ -280,7 +275,7 @@ export function LiftingPanel({ links = {} }: { links?: Record<string, string> })
               <tbody>
                 {MONTHS.map((month, index) => (
                   <tr key={month} className="border-t border-line">
-                    <td className="px-3 py-3 text-ink">{index === 11 ? `${month} (1–9)` : month}</td>
+                    <td className="px-3 py-3 text-ink">{index === 11 ? `${month} (1–26)` : month}</td>
                     <td className="px-3 py-3 text-right text-muted tabular-nums">{monthly.sessions[index]}</td>
                     <td className="px-3 py-3 text-right text-muted tabular-nums">{formatOneDecimal(monthly.hours[index])}</td>
                   </tr>
@@ -325,8 +320,8 @@ export function LiftingPanel({ links = {} }: { links?: Record<string, string> })
           </table>
         </div>
         <p className="mt-3 max-w-3xl text-sm leading-6 text-muted">
-          There is no barbell back squat and no Romanian deadlift in the log. The squat variants are assisted pistol squats,
-          jump squats, bodyweight squats, Bulgarian split squats, and one landmine squat and press.
+          There is no Romanian deadlift in the log. The squat variants are assisted pistol squats, jump squats,
+          bodyweight squats, Bulgarian split squats, one landmine squat and press, and barbell squats on Dec 18.
         </p>
       </div>
 

@@ -112,7 +112,7 @@ for (const activity of activities) {
 }
 
 export const monthlyRuns: MonthRun[] = MONTHS.map((label, index) => ({
-  label: index === 11 ? `${label} 1–9` : label,
+  label: index === 11 ? `${label} 1–26` : label,
   miles: Math.round(monthMiles[index] * 100) / 100,
   milesLabel: monthMiles[index].toFixed(1),
   runs: monthRuns[index],
@@ -137,7 +137,7 @@ export const runZones = ZONES.map((label, index) => ({
 export const weeks: WeekHours[] = (() => {
   const out: WeekHours[] = [];
   let cursor = utc("2025-12-29");
-  const end = utc("2026-12-07");
+  const end = utc(mondayOf(DATA_END));
   const index = new Map<string, number>();
   while (cursor <= end) {
     const start = isoFromUtc(cursor);
