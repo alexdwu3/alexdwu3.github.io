@@ -46,7 +46,7 @@ export const GROUP_COLOR: Record<Group, string> = {
 };
 
 export const DATA_START = "2026-01-01";
-export const DATA_END = "2026-12-09";
+export const DATA_END = "2026-12-26";
 
 export const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 export const MONTHS_LONG = [

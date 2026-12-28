@@ -7929,5 +7929,104 @@
         ]
       }
     ]
+  },
+  {
+    "id": "l-2026-12-18-059",
+    "date": "2026-12-18",
+    "name": "goofing around",
+    "min": 31.02,
+    "avg": null,
+    "exercises": [
+      {
+        "name": "Squat (Barbell)",
+        "sets": [
+          {
+            "type": "warmup",
+            "w": 45,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "warmup",
+            "w": 75,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 135,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 175,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Bulgarian Split Squat (Barbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 85,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 85,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Box Jump",
+        "sets": [
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": null,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      },
+      {
+        "name": "Bench Press (Barbell)",
+        "sets": [
+          {
+            "type": "normal",
+            "w": 135,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          },
+          {
+            "type": "normal",
+            "w": 135,
+            "reps": 5,
+            "dur": null,
+            "dist": null
+          }
+        ]
+      }
+    ]
   }
 ]

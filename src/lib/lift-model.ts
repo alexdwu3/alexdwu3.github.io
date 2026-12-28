@@ -1,4 +1,5 @@
 import {
+  DATA_END,
   type LiftSession,
   type LiftSet,
   formatFullDate,
@@ -23,7 +24,9 @@ export const FAMILY_NAME: Record<Family, string> = {
 const VARIANT: Record<string, { family: Family; label: string }> = {
   "Assisted Pistol Squats": { family: "squat", label: "Assisted pistol squat" },
   "Squat (Bodyweight)": { family: "squat", label: "Bodyweight squat" },
+  "Squat (Barbell)": { family: "squat", label: "Barbell squat" },
   "Bulgarian Split Squat": { family: "squat", label: "Bulgarian split squat" },
+  "Bulgarian Split Squat (Barbell)": { family: "squat", label: "Bulgarian split squat" },
   "Jump Squat": { family: "squat", label: "Jump squat" },
   "Landmine Squat and Press": { family: "squat", label: "Landmine squat and press" },
   "Incline Bench Press (Dumbbell)": { family: "bench", label: "Incline DB press" },
@@ -156,7 +159,7 @@ export function liftSetCounts(lifts: LiftSession[]) {
 export function liftWeeks(lifts: LiftSession[]) {
   const out: { start: string; label: string; count: number }[] = [];
   let cursor = utc("2025-12-29");
-  const end = utc("2026-12-07");
+  const end = utc(mondayOf(DATA_END));
   const index = new Map<string, number>();
   while (cursor <= end) {
     const start = isoFromUtc(cursor);

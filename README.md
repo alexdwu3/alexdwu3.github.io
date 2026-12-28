@@ -59,7 +59,7 @@ With the flag off, or without the private file, the pages render the same log an
 
 ## Facts on the site
 
-Work history, dates, and metrics come from the master resume. Workout totals come from the 2026 log (January 1–December 9): Garmin cardio, one hills run, and 59 Hevy strength sessions. Purchase counts for the DJ library are not published, because they were not confirmed. Grok Bot is credited as the platform the dashboards run on.
+Work history, dates, and metrics come from the master resume. Workout totals come from the 2026 log (January 1–December 26): Garmin cardio, one hills run, and 60 Hevy strength sessions. Purchase counts for the DJ library are not published, because they were not confirmed. Grok Bot is credited as the platform the dashboards run on.
 
 ## Stack
 
